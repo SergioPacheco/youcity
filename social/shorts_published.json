@@ -1423,5 +1423,20 @@
     },
     "url": "https://youcity.app/city/beijing?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=beijing",
     "clip_id": "beijing-01"
+  },
+  {
+    "city_slug": "sydney",
+    "city_name": "Sydney",
+    "country": "Australia",
+    "video_path": "out/shorts/2026-11-28/sydney-01.mp4",
+    "video_size_mb": 2.37,
+    "radio_name": "2GB 873 2MFM",
+    "published_at": "2026-11-28T22:06:21.548545+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1443208284648966"
+    },
+    "url": "https://youcity.app/city/sydney?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=sydney",
+    "clip_id": "sydney-01"
   }
 ]
