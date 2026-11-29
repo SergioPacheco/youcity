@@ -1453,5 +1453,20 @@
     },
     "url": "https://youcity.app/city/buenos-aires?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=buenos-aires",
     "clip_id": "buenos-aires-01"
+  },
+  {
+    "city_slug": "atlanta",
+    "city_name": "Atlanta",
+    "country": "United States",
+    "video_path": "out/shorts/2026-11-29/atlanta-01.mp4",
+    "video_size_mb": 1.77,
+    "radio_name": "WUBL The Bull",
+    "published_at": "2026-11-29T22:06:16.607618+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1671386474713413"
+    },
+    "url": "https://youcity.app/city/atlanta?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=atlanta",
+    "clip_id": "atlanta-01"
   }
 ]
