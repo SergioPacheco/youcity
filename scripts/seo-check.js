@@ -7,6 +7,7 @@ const { existsSync, readdirSync, readFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
 const { loadCatalog: loadCanonicalCatalog } = require("./load-catalog");
 const { loadBlogArticles } = require("./blog-content");
+const { slugify } = require("../src/core/url.mjs");
 
 const ROOT_DIR = resolve(__dirname, "..");
 const OUTPUT_DIR = resolve(ROOT_DIR, "dist");
@@ -117,13 +118,6 @@ function checkPage(file, { indexable = true } = {}) {
   }
 
   return { title, canonical, description };
-}
-
-function slugify(value) {
-  let slug = String(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  while (slug.startsWith("-")) slug = slug.slice(1);
-  while (slug.endsWith("-")) slug = slug.slice(0, -1);
-  return slug;
 }
 
 function stripTags(value) {

@@ -11,6 +11,7 @@
 const { existsSync, mkdirSync, readFileSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
 const { loadCatalog } = require("./load-catalog");
+const { slugify } = require("../src/core/url.mjs");
 
 const ROOT_DIR = resolve(__dirname, "..");
 const DATA_DIR = resolve(ROOT_DIR, "data");
@@ -63,17 +64,6 @@ const ROOT_COUNTRY_CODE = Object.entries(DISCOVERCARS_ROOTS_BY_CODE).reduce((res
   roots.forEach((root) => { result[root] = code; });
   return result;
 }, {});
-
-function slugify(value) {
-  let slug = String(value)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-");
-  while (slug.startsWith("-")) slug = slug.slice(1);
-  while (slug.endsWith("-")) slug = slug.slice(0, -1);
-  return slug;
-}
 
 function normalizeText(value) {
   return slugify(value).replaceAll("-", " ").trim();

@@ -1,5 +1,6 @@
 const { existsSync, mkdirSync, readFileSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
+const { slugify: slugifyCity } = require("../src/core/url.mjs");
 const {
   escapeHtml,
   loadBlogArticles,
@@ -32,17 +33,6 @@ function fillTemplate(template, replacements) {
   for (const [key, value] of Object.entries(replacements)) html = html.replaceAll(`{{${key}}}`, String(value));
   if (/{{[A-Z_]+}}/.test(html)) throw new Error("Blog template contains an unreplaced placeholder");
   return html;
-}
-
-function slugifyCity(value) {
-  let slug = String(value)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-");
-  while (slug.startsWith("-")) slug = slug.slice(1);
-  while (slug.endsWith("-")) slug = slug.slice(0, -1);
-  return slug;
 }
 
 function formatDate(datePublished) {

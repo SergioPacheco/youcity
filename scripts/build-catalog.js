@@ -8,6 +8,7 @@
  */
 const { existsSync, mkdirSync, readFileSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
+const { slugify } = require("../src/core/url.mjs");
 
 const ROOT_DIR = resolve(__dirname, "..");
 const DATA_DIR = resolve(ROOT_DIR, "data");
@@ -84,15 +85,6 @@ function writeInitialAsset(catalog) {
   const initial = catalog.slice(0, INITIAL_CITY_COUNT);
   writeFileSync(INITIAL_OUTPUT_PATH, `${header}const INITIAL_CATALOG = ${JSON.stringify(initial)};\nexport { INITIAL_CATALOG };\nexport default INITIAL_CATALOG;\n`);
   return initial.length;
-}
-
-function slugify(value) {
-  return String(value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
 }
 
 function writeRadioIndex(catalog) {

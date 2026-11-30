@@ -1,3 +1,4 @@
+import { slugify } from "../../core/url.mjs";
 const DEFAULT_SITE_URL = "https://youcity.app";
 const DEFAULT_MODE = "drive";
 const SUPPORTED_MODES = ["drive", "bike", "walk", "drone", "beach_walk"];
@@ -39,17 +40,6 @@ function phraseInText(text, phrase) {
   const normalizedText = ` ${normalizeText(text)} `;
   const normalizedPhrase = ` ${normalizeText(phrase)} `;
   return Boolean(normalizedPhrase.trim()) && normalizedText.includes(normalizedPhrase);
-}
-
-function slugify(value) {
-  let slug = String(value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-");
-  while (slug.startsWith("-")) slug = slug.slice(1);
-  while (slug.endsWith("-")) slug = slug.slice(0, -1);
-  return slug;
 }
 
 function countryName(country) {

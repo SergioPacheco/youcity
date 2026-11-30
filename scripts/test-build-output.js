@@ -11,16 +11,13 @@
 const { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
 const { tmpdir } = require("node:os");
-const { validateModuleImports } = require("./build-static.js");
+const { validateModuleImports, STATIC_FILES } = require("./build-static.js");
 const { loadBlogArticles } = require("./blog-content");
+const { slugify } = require("../src/core/url.mjs");
 
 const ROOT_DIR = resolve(__dirname, "..");
 const OUTPUT_DIR = resolve(ROOT_DIR, "dist");
 const catalog = require("../data/catalog.json");
-
-function slugify(value) {
-  return String(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-}
 
 // Derive the published blog set from source content (same loader as the build),
 // so the sitemap expectation stays in sync when articles are added or removed.
@@ -48,40 +45,14 @@ const foodPaths = (catalog || [])
   .map((city) => `/city/${slugify(city.name)}/food`);
 
 const REQUIRED_FILES = [
-  "src/main.mjs",
-  "src/integrations/analytics.mjs",
-  "src/integrations/consent.mjs",
-  "src/app/bootstrap.mjs",
-  "src/radio/radio-controller.mjs",
-  "src/radio/radio-panel.mjs",
-  "src/radio/radio-browser.mjs",
-  "src/radio/radio-browser-feature.mjs",
-  "src/radio/radio-now-playing.mjs",
-  "src/radio/radio-now-playing-server.mjs",
-  "src/radio/radio-youtube.mjs",
-  "src/radio/radio-media-feature.mjs",
-  "src/radio/radio-station.mjs",
-  "src/radio/radio-station-repository.mjs",
-  "src/radio/radio-catalog-index.mjs",
-  "src/features/travel/destination-commerce.mjs",
-  "src/features/travel/flight-origin.mjs",
-  "src/features/street-food/street-food-repository.mjs",
-  "src/features/street-food/street-food-loader.mjs",
-  "src/features/street-food/street-food-controller.mjs",
+  ...STATIC_FILES,
   "data/street-food.json",
-  "styles.css",
   "blog.css",
   "privacy.html",
   "terms.html",
   "index.html",
-  "blog/index.html",
-  "blog/explore-a-city-virtually-before-travelling.html",
-  "blog/discovering-a-citys-atmosphere-through-local-radio.html",
-  "blog/paris-in-3-days.html",
-  "blog/lisbon-or-porto.html",
-  "blog/how-to-choose-hotel-location.html",
-  "blog/plan-weekend-city-break.html",
-  "blog/plan-self-guided-city-walk.html"
+  ...blogSlugs.map((slug) => `blog/${slug}.html`),
+  "blog/index.html"
 ];
 
 console.log("Build Output Validation\n");

@@ -14,6 +14,7 @@
 // - no secrets, no invented coordinates, no price/schedule claims.
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { slugify } from "../src/core/url.mjs";
 import {
   STREET_FOOD_PLACE_KINDS,
   STREET_FOOD_SCHEMA_VERSION,
@@ -23,16 +24,6 @@ import {
 
 const YOUTUBE_ID_PATTERN = /^[A-Za-z0-9_-]{11}$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
-
-function slugify(value) {
-  // Mirror of slugify() in src/core/url.mjs and scripts/build-static.js.
-  return String(value || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
 
 function isHttpsUrl(value) {
   try {

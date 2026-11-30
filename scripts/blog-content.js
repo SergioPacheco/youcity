@@ -1,5 +1,6 @@
 const { existsSync, readdirSync, readFileSync } = require("node:fs");
 const { join, resolve, relative } = require("node:path");
+const { slugify: slugifyCity } = require("../src/core/url.mjs");
 
 const ALLOWED_KEYS = new Set([
   "title",
@@ -165,17 +166,6 @@ function parseArticleFile(filePath, { now = new Date() } = {}) {
   const source = readFileSync(filePath, "utf8");
   const parsed = parseFrontmatter(source, filePath);
   return validateArticle({ ...parsed.frontmatter, body: parsed.body, sourcePath: filePath }, { filePath, now });
-}
-
-function slugifyCity(value) {
-  let slug = String(value)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-");
-  while (slug.startsWith("-")) slug = slug.slice(1);
-  while (slug.endsWith("-")) slug = slug.slice(0, -1);
-  return slug;
 }
 
 function getPublishedArticles(articles, now = new Date()) {

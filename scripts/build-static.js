@@ -10,6 +10,7 @@ const { spawnSync } = require("node:child_process");
 const { dirname, join, resolve, relative } = require("node:path");
 const { loadCatalog: loadCanonicalCatalog } = require("./load-catalog");
 const { buildBlog } = require("./build-blog");
+const { slugify } = require("../src/core/url.mjs");
 
 const ROOT_DIR = resolve(__dirname, "..");
 const OUTPUT_DIR = resolve(ROOT_DIR, "dist");
@@ -35,81 +36,20 @@ const CITY_SUFFIX = String(process.env.SEO_CITY_SUFFIX || "");
 const SITE_NAME = "YouCity";
 const SOCIAL_IMAGE = `${SITE_URL}${SITE_PATH}/assets/hero-saopaulo.webp`;
 const SOCIAL_ALT = "YouCity — immersive city rides around the world";
-const STATIC_ASSETS = [
-  "styles.css",
-  "src/catalog/catalog.mjs",
-  "src/catalog/catalog-initial.mjs",
-  "src/features/map/map-config.mjs",
-  "affiliate/affiliate-config.js",
-  "affiliate/affiliate-overrides.js",
-  "affiliate/affiliate-engine.js",
-  "affiliate/affiliate-catalog.js",
-  "affiliate/affiliate-tracking.js",
-  "src/integrations/analytics.mjs",
-  "src/integrations/consent.mjs",
-  "affiliate/affiliate-experiments.js",
-  "affiliate/affiliate-resolver.js",
-  "affiliate/providers/expedia.js",
-  "affiliate/providers/booking.js",
-  "affiliate/providers/viator.js",
-  "affiliate/providers/discovercars.js",
-  "affiliate/providers/travelpayouts.js",
-  "affiliate/providers/airalo.js",
-  "affiliate/providers/heymondo.js",
-  "affiliate/providers/stay22.js",
-  "src/features/travel/discovercars-locations.js",
-  "src/features/comment-assistant/comment-assistant-controller.mjs",
-  "src/features/comment-assistant/core.mjs",
-  "src/features/comment-assistant/history.mjs",
-  "src/features/comment-assistant/comments.mjs",
-  "src/features/comment-assistant/share-destinations.mjs",
-  "data/comment-templates.mjs",
-  "src/main.mjs",
-  "src/app/bootstrap.mjs",
-  "src/app/dom.mjs",
-  "src/navigation/navigation-controller.mjs",
-  "src/sharing/sharing-controller.mjs",
-  "src/sharing/comment-share.mjs",
-  "src/ui/layers-controller.mjs",
-  "src/ui/city-browser.mjs",
-  "src/ui/media-controls.mjs",
-  "src/ui/connection-quality.mjs",
-  "src/core/video-policy.mjs",
-  "src/core/async-guard.mjs",
-  "src/core/lazy-module.mjs",
-  "src/core/url.mjs",
-  "src/core/storage.mjs",
-  "src/catalog/catalog-repository.mjs",
-  "src/city/city-selection.mjs",
-  "src/state/store.mjs",
-  "src/player/youtube-player.mjs",
-  "src/player/video-controller.mjs",
-  "src/radio/radio-controller.mjs",
-  "src/radio/radio-panel.mjs",
-  "src/radio/radio-browser.mjs",
-  "src/radio/radio-browser-feature.mjs",
-  "src/radio/radio-now-playing.mjs",
-  "src/radio/radio-now-playing-server.mjs",
-  "src/radio/radio-youtube.mjs",
-  "src/radio/radio-media-feature.mjs",
-  "src/radio/radio-station.mjs",
-  "src/radio/radio-station-repository.mjs",
-  "src/radio/radio-catalog-index.mjs",
-  "src/features/comment-assistant/comment-assistant-loader.mjs",
-  "src/features/map/map-controller.mjs",
-  "src/features/map/map-feature-loader.mjs",
-  "src/features/city-guide/city-guide-controller.mjs",
-  "src/features/street-food/street-food-repository.mjs",
-  "src/features/street-food/street-food-loader.mjs",
-  "src/features/street-food/street-food-controller.mjs",
-  "src/features/travel/destination-commerce.mjs",
-  "src/features/travel/flight-origin.mjs",
-  "src/features/travel/stay22-loader.mjs",
-  "src/features/travel/secondary-providers-loader.mjs",
-  "src/features/travel/travel-controller.mjs",
-  "src/weather/weather-controller.mjs"
-];
-const STATIC_FILES = STATIC_ASSETS;
+const BROWSER_SOURCE_DIRS = ["src", "affiliate"];
+const EXTRA_STATIC_FILES = ["styles.css", "data/comment-templates.mjs"];
+
+function listBrowserModules(dir) {
+  return readdirSync(join(ROOT_DIR, dir), { withFileTypes: true })
+    .flatMap((entry) => {
+      const path = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) return listBrowserModules(path);
+      return /\.m?js$/.test(entry.name) ? [path] : [];
+    })
+    .sort();
+}
+
+const STATIC_FILES = [...EXTRA_STATIC_FILES, ...BROWSER_SOURCE_DIRS.flatMap(listBrowserModules)];
 
 function assetVersion() {
   const supplied = String(process.env.ASSET_VERSION || process.env.GITHUB_SHA || "").trim();
@@ -117,7 +57,7 @@ function assetVersion() {
 }
 
 const ASSET_VERSION = assetVersion();
-const staticAssetPattern = STATIC_ASSETS.map((file) => file.replaceAll(".", String.raw`\.`)).join("|");
+const staticAssetPattern = STATIC_FILES.map((file) => file.replaceAll(".", String.raw`\.`)).join("|");
 const STATIC_ASSET_PATTERN = new RegExp(
   String.raw`((?:href|src)=["'])([^"']*\/(?:${staticAssetPattern})(?:\?[^"']*)?)(["'])`,
   "g"
@@ -152,16 +92,6 @@ function jsonForHtml(value) {
   return JSON.stringify(value).replaceAll("<", String.raw`\u003c`);
 }
 
-function slugify(value) {
-  let slug = String(value)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-");
-  while (slug.startsWith("-")) slug = slug.slice(1);
-  while (slug.endsWith("-")) slug = slug.slice(0, -1);
-  return slug;
-}
 
 function loadDiscoverCarsCatalog() {
   const file = resolve(ROOT_DIR, "data/discovercars-locations.json");
@@ -707,15 +637,7 @@ function listModuleFiles(directory) {
 function validateModuleImports(outputDir = OUTPUT_DIR, { checkRequired = outputDir === OUTPUT_DIR } = {}) {
   const modulePattern = /(?:from\s+|import\s*(?:\(\s*)?)["'](\.[^"']+\.(?:mjs|js)(?:\?[^"']*)?)["']/g;
   
-  const requiredFiles = [
-    "src/main.mjs",
-    "src/integrations/analytics.mjs",
-    "src/integrations/consent.mjs",
-    "src/app/bootstrap.mjs",
-    "styles.css",
-    "privacy.html",
-    "terms.html"
-  ];
+  const requiredFiles = [...STATIC_FILES, "privacy.html", "terms.html"];
 
   if (checkRequired) {
     for (const file of requiredFiles) {
@@ -765,7 +687,8 @@ module.exports = {
   cityFoodSeo,
   prepareStaticHtmlPage,
   trustedEditorialUrl,
-  validateModuleImports
+  validateModuleImports,
+  STATIC_FILES
 };
 
 function main() {
