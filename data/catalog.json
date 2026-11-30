@@ -25093,5 +25093,673 @@
         "url": "https://26673.live.streamtheworld.com/CBN_FLOAAC.aac"
       }
     ]
+  },
+  {
+    "name": "Brussels",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "HdKO_HZhpHQ",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF VivaCité Bruxelles",
+        "url": "https://radios.rtbf.be/vivabxl-64.aac"
+      },
+      {
+        "name": "La Première - Bruxelles",
+        "url": "https://radios.rtbf.be/laprem1erebxl-128.mp3"
+      },
+      {
+        "name": "Bruzz",
+        "url": "https://rrr.sz.xlcdn.com/?account=fmbrussel&file=fmb988.mp3&type=live&service=icecast&protocol=https&port=8000&output=pls"
+      }
+    ],
+    "coordinates": [
+      50.8503,
+      4.3517
+    ]
+  },
+  {
+    "name": "Antwerp",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "tPXksjJCUAs",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "Radio FG Antwerpen",
+        "url": "https://stream.rcs.revma.com/5wesqhfap98uv"
+      },
+      {
+        "name": "VRT Radio 2 Antwerpen",
+        "url": "https://icecast.vrtcdn.be/ra2ant-high.mp3"
+      },
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      }
+    ],
+    "coordinates": [
+      51.2194,
+      4.4025
+    ]
+  },
+  {
+    "name": "Ghent",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "YU92Ato4eq0",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "Radio Ruby",
+        "url": "https://ruby.stream.laut.fm/ruby"
+      },
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      51.0543,
+      3.7174
+    ]
+  },
+  {
+    "name": "Bruges",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "zZyOQFpe_lw",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "Radio Roya",
+        "url": "https://server-26.stream-server.nl:18632/stream"
+      },
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      51.2093,
+      3.2247
+    ]
+  },
+  {
+    "name": "Leuven",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "69NJz8pmChw",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "MNM",
+        "url": "https://icecast.vrtcdn.be/mnm.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      50.8798,
+      4.7005
+    ]
+  },
+  {
+    "name": "Mechelen",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "Lsm_NhIdVTw",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "MNM",
+        "url": "https://icecast.vrtcdn.be/mnm.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      51.0259,
+      4.4776
+    ]
+  },
+  {
+    "name": "Liège",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "HlSTZzbg920",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF VivaCité Liège",
+        "url": "https://radios.rtbf.be/vivaliege-64.aac"
+      },
+      {
+        "name": "RTBF La Première Liège",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      },
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      }
+    ],
+    "coordinates": [
+      50.6326,
+      5.5797
+    ]
+  },
+  {
+    "name": "Namur",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "BCRzerBGfUk",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF VivaCité Namur & Brabant Wallon",
+        "url": "https://radios.rtbf.be/vivanamurbw-64.aac"
+      },
+      {
+        "name": "Equinoxe, La Radio Découverte",
+        "url": "https://stream.equinoxenamur.be/Equinoxe.mp3"
+      },
+      {
+        "name": "RTBF La Première",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      }
+    ],
+    "coordinates": [
+      50.4674,
+      4.8718
+    ]
+  },
+  {
+    "name": "Dinant",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "Rubdndei_J8",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF VivaCité Namur & Brabant Wallon",
+        "url": "https://radios.rtbf.be/vivanamurbw-64.aac"
+      },
+      {
+        "name": "RTBF La Première",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      50.2622,
+      4.9117
+    ]
+  },
+  {
+    "name": "Charleroi",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "1rBkThbsYbk",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF VivaCité Charleroi",
+        "url": "https://radios.rtbf.be/vivacharleroi-64.aac"
+      },
+      {
+        "name": "Mixx FM Charleroi",
+        "url": "https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3"
+      },
+      {
+        "name": "RTBF La Première",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      }
+    ],
+    "coordinates": [
+      50.4108,
+      4.4446
+    ]
+  },
+  {
+    "name": "Mons",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "Wasf2mGBYT4",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF VivaCité Hainaut",
+        "url": "https://radios.rtbf.be/vivahainaut-64.aac"
+      },
+      {
+        "name": "RTBF La Première",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      }
+    ],
+    "coordinates": [
+      50.4542,
+      3.9523
+    ]
+  },
+  {
+    "name": "Ostend",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "0q5jThXkWSQ",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      51.2154,
+      2.9287
+    ]
+  },
+  {
+    "name": "Kortrijk",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "0yF0CwlR_uI",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "MNM",
+        "url": "https://icecast.vrtcdn.be/mnm.aac"
+      }
+    ],
+    "coordinates": [
+      50.827,
+      3.265
+    ]
+  },
+  {
+    "name": "Hasselt",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "Q0COWQyP4Jw",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "MNM",
+        "url": "https://icecast.vrtcdn.be/mnm.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      50.9307,
+      5.3325
+    ]
+  },
+  {
+    "name": "Ypres",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "gyTUOC4_VJ8",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      50.851,
+      2.8857
+    ]
+  },
+  {
+    "name": "Tournai",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "NARUkQkTvqY",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF La Première",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      },
+      {
+        "name": "RTBF VivaCité Hainaut",
+        "url": "https://radios.rtbf.be/vivahainaut-64.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      50.6056,
+      3.3882
+    ]
+  },
+  {
+    "name": "Genk",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "yDkd2nr7rAU",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "VRT Radio 1",
+        "url": "https://icecast.vrtcdn.be/radio1.aac"
+      },
+      {
+        "name": "MNM",
+        "url": "https://icecast.vrtcdn.be/mnm.aac"
+      },
+      {
+        "name": "Studio Brussel",
+        "url": "https://icecast.vrtcdn.be/stubru.aac"
+      }
+    ],
+    "coordinates": [
+      50.965,
+      5.5
+    ]
+  },
+  {
+    "name": "Durbuy",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "videos": {
+      "drive": [],
+      "bike": [],
+      "walk": [
+        {
+          "id": "sO5Z3KspdQs",
+          "start": 0,
+          "aspectRatio": "16:9"
+        }
+      ],
+      "drone": [],
+      "beach_walk": []
+    },
+    "radios": [
+      {
+        "name": "RTBF La Première",
+        "url": "https://radios.rtbf.be/laprem1ere-64.aac"
+      },
+      {
+        "name": "RTBF VivaCité Luxembourg",
+        "url": "https://radios.rtbf.be/vivalux-64.aac"
+      },
+      {
+        "name": "Klara",
+        "url": "https://icecast.vrtcdn.be/klara.aac"
+      }
+    ],
+    "coordinates": [
+      50.352,
+      5.456
+    ]
   }
 ]

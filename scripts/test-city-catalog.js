@@ -9,7 +9,20 @@ const catalog = loadCatalog(ROOT_DIR);
 const granada = catalog.find((city) => city.name === "Granada" && city.country === "Spain");
 assert.ok(granada, "Granada, Spain must be in the city catalog");
 assert.equal(granada.countryCode, "ES");
-assert.equal(catalog.length, 248, "catalog should contain 248 cities including Beach Walk destinations");
+assert.equal(catalog.length, 266, "catalog should contain 266 cities including Belgium");
+const belgianCities = [
+  "Brussels", "Antwerp", "Ghent", "Bruges", "Leuven", "Mechelen", "Liège", "Namur", "Dinant",
+  "Charleroi", "Mons", "Ostend", "Kortrijk", "Hasselt", "Ypres", "Tournai", "Genk", "Durbuy"
+];
+assert.deepEqual(
+  catalog.filter((city) => city.country === "Belgium").map((city) => city.name),
+  belgianCities,
+  "Belgium should contain the curated city set"
+);
+assert.ok(catalog.filter((city) => city.country === "Belgium").every((city) => city.countryCode === "BE"));
+assert.ok(catalog.filter((city) => city.country === "Belgium").every((city) => city.radios.length > 0));
+assert.ok(catalog.filter((city) => city.country === "Belgium").every((city) => city.videos.walk.length === 1));
+assert.equal(catalog.find((city) => city.name === "Antwerp").videos.walk[0].id, "tPXksjJCUAs");
 assert.deepEqual(Array.from(granada.videos.drive, (video) => video.id), ["zMTHYYszb94"]);
 assert.deepEqual(Array.from(granada.videos.walk, (video) => video.id), ["X1unB-eKnB4", "thvjqM6ksHI"]);
 assert.deepEqual(Array.from(granada.videos.drone, (video) => video.id), ["c6u22gDXtYw"]);

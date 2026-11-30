@@ -8859,5 +8859,599 @@
   "florianopolis": {
     "status": "incomplete",
     "reason": "NOT_ENOUGH_PLACES"
+  },
+  "brussels": {
+    "status": "complete",
+    "city": "Brussels",
+    "country": "Belgium",
+    "summary": {
+      "title": "Brussels",
+      "description": "City in Belgium",
+      "extract": "Brussels is the capital of Belgium and a multilingual city at the centre of the country. Its historic core is known for the Grand Place, while the wider capital region combines medieval streets, Art Nouveau architecture, European institutions, parks and neighbourhoods with distinct local identities.",
+      "url": "https://en.wikipedia.org/wiki/Brussels"
+    },
+    "places": [
+      {
+        "name": "Grand Place",
+        "description": "Historic central square surrounded by ornate guildhalls and the Brussels City Hall.",
+        "url": "https://en.wikipedia.org/wiki/Grand_Place"
+      },
+      {
+        "name": "Atomium",
+        "description": "Landmark structure built for the 1958 Brussels World Fair and now a city symbol.",
+        "url": "https://en.wikipedia.org/wiki/Atomium"
+      },
+      {
+        "name": "Manneken Pis",
+        "description": "Small historic fountain sculpture near the centre of Brussels.",
+        "url": "https://en.wikipedia.org/wiki/Manneken_Pis"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Brussels"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "antwerp": {
+    "status": "complete",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "summary": {
+      "title": "Antwerp",
+      "description": "City in Belgium",
+      "extract": "Antwerp is a major Belgian port city on the Scheldt River and the capital of Antwerp Province. The city combines a medieval centre with a prominent railway station, a long tradition of diamond trading, museums, fashion districts and a large harbour that shapes its modern identity.",
+      "url": "https://en.wikipedia.org/wiki/Antwerp"
+    },
+    "places": [
+      {
+        "name": "Cathedral of Our Lady",
+        "description": "Gothic cathedral in Antwerp known for its towers and major works by Peter Paul Rubens.",
+        "url": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady"
+      },
+      {
+        "name": "Antwerp Central Station",
+        "description": "Monumental railway station whose stone, glass and iron architecture is a city landmark.",
+        "url": "https://en.wikipedia.org/wiki/Antwerp_Central_Station"
+      },
+      {
+        "name": "Museum aan de Stroom",
+        "description": "Museum beside the docks that presents Antwerp, its port and connections with the wider world.",
+        "url": "https://en.wikipedia.org/wiki/Museum_aan_de_Stroom"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antwerp"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "ghent": {
+    "status": "complete",
+    "city": "Ghent",
+    "country": "Belgium",
+    "summary": {
+      "title": "Ghent",
+      "description": "City in Belgium",
+      "extract": "Ghent is a historic city in Flanders where the Leie and Scheldt rivers meet. Its compact centre brings together a medieval castle, canals, guildhouse-lined quays, university life and a busy cultural scene, making it one of Belgium’s most walkable large cities.",
+      "url": "https://en.wikipedia.org/wiki/Ghent"
+    },
+    "places": [
+      {
+        "name": "Gravensteen",
+        "description": "Medieval castle in the centre of Ghent with preserved defensive walls and towers.",
+        "url": "https://en.wikipedia.org/wiki/Gravensteen"
+      },
+      {
+        "name": "Saint Bavo’s Cathedral",
+        "description": "Historic cathedral associated with Ghent and the Ghent Altarpiece.",
+        "url": "https://en.wikipedia.org/wiki/Saint_Bavo’s_Cathedral"
+      },
+      {
+        "name": "Graslei and Korenlei",
+        "description": "Riverside quays lined with historic facades along the Leie in the old town.",
+        "url": "https://en.wikipedia.org/wiki/Graslei_and_Korenlei"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ghent"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "bruges": {
+    "status": "complete",
+    "city": "Bruges",
+    "country": "Belgium",
+    "summary": {
+      "title": "Bruges",
+      "description": "City in Belgium",
+      "extract": "Bruges is a Flemish city in northwest Belgium whose historic centre is a UNESCO World Heritage Site. Canals, medieval buildings, market squares and cobbled lanes give the city a distinctive compact character, while the Belfry and the Markt form its best-known urban landmarks.",
+      "url": "https://en.wikipedia.org/wiki/Bruges"
+    },
+    "places": [
+      {
+        "name": "Belfry of Bruges",
+        "description": "Medieval bell tower on the Markt offering a landmark view over the historic centre.",
+        "url": "https://en.wikipedia.org/wiki/Belfry_of_Bruges"
+      },
+      {
+        "name": "Markt",
+        "description": "Central market square surrounded by historic buildings and public spaces.",
+        "url": "https://en.wikipedia.org/wiki/Markt"
+      },
+      {
+        "name": "Basilica of the Holy Blood",
+        "description": "Historic church on Burg Square associated with a venerated relic.",
+        "url": "https://en.wikipedia.org/wiki/Basilica_of_the_Holy_Blood"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bruges"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "leuven": {
+    "status": "complete",
+    "city": "Leuven",
+    "country": "Belgium",
+    "summary": {
+      "title": "Leuven",
+      "description": "City in Belgium",
+      "extract": "Leuven is a university city in Flemish Brabant, east of Brussels, known for KU Leuven, historic architecture and an active student atmosphere. The centre combines a richly decorated town hall, university colleges, pedestrian streets, breweries and the long social corridor of the Oude Markt.",
+      "url": "https://en.wikipedia.org/wiki/Leuven"
+    },
+    "places": [
+      {
+        "name": "Leuven Town Hall",
+        "description": "Gothic town hall on the Grote Markt decorated with numerous statues and architectural details.",
+        "url": "https://en.wikipedia.org/wiki/Leuven_Town_Hall"
+      },
+      {
+        "name": "Oude Markt",
+        "description": "Central square with a dense row of cafes and a strong connection to university life.",
+        "url": "https://en.wikipedia.org/wiki/Oude_Markt"
+      },
+      {
+        "name": "University Library",
+        "description": "Historic university library and tower on Ladeuzeplein, rebuilt after wartime destruction.",
+        "url": "https://en.wikipedia.org/wiki/University_Library"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leuven"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "mechelen": {
+    "status": "complete",
+    "city": "Mechelen",
+    "country": "Belgium",
+    "summary": {
+      "title": "Mechelen",
+      "description": "City in Belgium",
+      "extract": "Mechelen is a historic city in the province of Antwerp between Brussels and Antwerp. Its centre is organised around the Grote Markt and Saint Rumbold’s Tower, with former beguinages, churches, palaces and canals that preserve the city’s role as an important medieval and early modern centre.",
+      "url": "https://en.wikipedia.org/wiki/Mechelen"
+    },
+    "places": [
+      {
+        "name": "St. Rumbold’s Cathedral",
+        "description": "Landmark cathedral whose tower dominates Mechelen’s historic skyline.",
+        "url": "https://en.wikipedia.org/wiki/St._Rumbold’s_Cathedral"
+      },
+      {
+        "name": "Grote Markt",
+        "description": "Main square bordered by the town hall, cathedral and historic houses.",
+        "url": "https://en.wikipedia.org/wiki/Grote_Markt"
+      },
+      {
+        "name": "Hof van Busleyden",
+        "description": "Renaissance palace that houses a museum about Mechelen and its history.",
+        "url": "https://en.wikipedia.org/wiki/Hof_van_Busleyden"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mechelen"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "liege": {
+    "status": "complete",
+    "city": "Liège",
+    "country": "Belgium",
+    "summary": {
+      "title": "Liège",
+      "description": "City in Belgium",
+      "extract": "Liège is the largest city in Wallonia and an important cultural and industrial centre on the Meuse River. Its urban landscape mixes a historic centre, steep stairways, riverfront districts, museums and the distinctive glass railway station designed by Santiago Calatrava.",
+      "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge"
+    },
+    "places": [
+      {
+        "name": "Montagne de Bueren",
+        "description": "Long historic stairway climbing from the centre toward the Citadel slopes.",
+        "url": "https://en.wikipedia.org/wiki/Montagne_de_Bueren"
+      },
+      {
+        "name": "Palace of the Prince-Bishops",
+        "description": "Historic palace complex on Place Saint-Lambert at the heart of Liège.",
+        "url": "https://en.wikipedia.org/wiki/Palace_of_the_Prince-Bishops"
+      },
+      {
+        "name": "Liège-Guillemins railway station",
+        "description": "Contemporary railway station recognised for its sweeping steel, glass and concrete roof.",
+        "url": "https://en.wikipedia.org/wiki/Liège-Guillemins_railway_station"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "namur": {
+    "status": "complete",
+    "city": "Namur",
+    "country": "Belgium",
+    "summary": {
+      "title": "Namur",
+      "description": "City in Belgium",
+      "extract": "Namur is the capital of Wallonia, located where the Sambre meets the Meuse. The city is shaped by its hilltop citadel, river views, historic centre and administrative role, with pedestrian streets and quays linking the major landmarks across the confluence.",
+      "url": "https://en.wikipedia.org/wiki/Namur"
+    },
+    "places": [
+      {
+        "name": "Citadel of Namur",
+        "description": "Fortified hilltop complex overlooking the city and the meeting of the Sambre and Meuse.",
+        "url": "https://en.wikipedia.org/wiki/Citadel_of_Namur"
+      },
+      {
+        "name": "Saint Aubin’s Cathedral",
+        "description": "Neoclassical cathedral and the seat of the Diocese of Namur.",
+        "url": "https://en.wikipedia.org/wiki/Saint_Aubin’s_Cathedral"
+      },
+      {
+        "name": "Meuse and Sambre confluence",
+        "description": "Riverside meeting point that defines Namur’s geography and city views.",
+        "url": "https://en.wikipedia.org/wiki/Meuse_and_Sambre_confluence"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Namur"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "dinant": {
+    "status": "complete",
+    "city": "Dinant",
+    "country": "Belgium",
+    "summary": {
+      "title": "Dinant",
+      "description": "City in Belgium",
+      "extract": "Dinant is a small city in Wallonia set along the Meuse River beneath a dramatic cliff. The citadel, collegiate church and saxophone-related heritage form a compact visitor route, while the riverfront and surrounding Ardennes landscapes give the city a strong visual identity.",
+      "url": "https://en.wikipedia.org/wiki/Dinant"
+    },
+    "places": [
+      {
+        "name": "Citadel of Dinant",
+        "description": "Fortification above the city with views across the Meuse valley.",
+        "url": "https://en.wikipedia.org/wiki/Citadel_of_Dinant"
+      },
+      {
+        "name": "Collegiate Church of Notre Dame",
+        "description": "Gothic church recognisable by its pear-shaped bell tower beside the river.",
+        "url": "https://en.wikipedia.org/wiki/Collegiate_Church_of_Notre_Dame"
+      },
+      {
+        "name": "Charles de Gaulle Bridge",
+        "description": "Bridge across the Meuse decorated with saxophone references linked to Adolphe Sax.",
+        "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle_Bridge"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dinant"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "charleroi": {
+    "status": "complete",
+    "city": "Charleroi",
+    "country": "Belgium",
+    "summary": {
+      "title": "Charleroi",
+      "description": "City in Belgium",
+      "extract": "Charleroi is a major city in Wallonia and a historic centre of coal, steel and industrial production. Its current identity combines post-industrial regeneration, museums, street art, cultural venues and neighbourhoods spread along the Sambre valley.",
+      "url": "https://en.wikipedia.org/wiki/Charleroi"
+    },
+    "places": [
+      {
+        "name": "Bois du Cazier",
+        "description": "Former coal mine and industrial heritage site commemorating the 1956 mining disaster.",
+        "url": "https://en.wikipedia.org/wiki/Bois_du_Cazier"
+      },
+      {
+        "name": "BPS22",
+        "description": "Contemporary art museum in a former industrial building near the city centre.",
+        "url": "https://en.wikipedia.org/wiki/BPS22"
+      },
+      {
+        "name": "Charleroi City Hall",
+        "description": "Central civic building with a belfry overlooking the city’s main square.",
+        "url": "https://en.wikipedia.org/wiki/Charleroi_City_Hall"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Charleroi"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "mons": {
+    "status": "complete",
+    "city": "Mons",
+    "country": "Belgium",
+    "summary": {
+      "title": "Mons",
+      "description": "City in Belgium",
+      "extract": "Mons is the capital of Hainaut Province in Wallonia and a historic city near the French border. Its centre rises around the Grand Place and the Baroque belfry, with museums, university activity and the annual Ducasse tradition shaping its cultural life.",
+      "url": "https://en.wikipedia.org/wiki/Mons"
+    },
+    "places": [
+      {
+        "name": "Belfry of Mons",
+        "description": "Baroque bell tower and UNESCO-listed landmark above the historic centre.",
+        "url": "https://en.wikipedia.org/wiki/Belfry_of_Mons"
+      },
+      {
+        "name": "Grand Place",
+        "description": "Main square bordered by historic facades, cafes and the town hall.",
+        "url": "https://en.wikipedia.org/wiki/Grand_Place"
+      },
+      {
+        "name": "Sainte-Waudru Collegiate Church",
+        "description": "Large Gothic church with important religious art and a prominent place in Mons.",
+        "url": "https://en.wikipedia.org/wiki/Sainte-Waudru_Collegiate_Church"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mons"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "ostend": {
+    "status": "complete",
+    "city": "Ostend",
+    "country": "Belgium",
+    "summary": {
+      "title": "Ostend",
+      "description": "City in Belgium",
+      "extract": "Ostend is a Belgian coastal city on the North Sea and a major seaside resort in West Flanders. Its long beach, promenade, harbour, seafood culture and museums create a different urban rhythm from inland Belgian cities.",
+      "url": "https://en.wikipedia.org/wiki/Ostend"
+    },
+    "places": [
+      {
+        "name": "Ostend beach and promenade",
+        "description": "Broad North Sea shoreline and promenade that define the city’s seaside character.",
+        "url": "https://en.wikipedia.org/wiki/Ostend_beach_and_promenade"
+      },
+      {
+        "name": "Fort Napoleon",
+        "description": "Pentagonal coastal fort built during the Napoleonic period outside the historic centre.",
+        "url": "https://en.wikipedia.org/wiki/Fort_Napoleon"
+      },
+      {
+        "name": "Mu.ZEE",
+        "description": "Museum focused on Belgian art and artists, located near the city centre.",
+        "url": "https://en.wikipedia.org/wiki/Mu.ZEE"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ostend"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "kortrijk": {
+    "status": "complete",
+    "city": "Kortrijk",
+    "country": "Belgium",
+    "summary": {
+      "title": "Kortrijk",
+      "description": "City in Belgium",
+      "extract": "Kortrijk is a city in West Flanders on the Leie River, close to the French border. Its centre combines medieval towers, a beguinage, market squares and renovated riverfront spaces with a strong textile and design heritage.",
+      "url": "https://en.wikipedia.org/wiki/Kortrijk"
+    },
+    "places": [
+      {
+        "name": "Broel Towers",
+        "description": "Pair of medieval towers beside the Leie and one of Kortrijk’s signature landmarks.",
+        "url": "https://en.wikipedia.org/wiki/Broel_Towers"
+      },
+      {
+        "name": "Beguinage of Kortrijk",
+        "description": "Historic enclosed beguinage and UNESCO-listed heritage area.",
+        "url": "https://en.wikipedia.org/wiki/Beguinage_of_Kortrijk"
+      },
+      {
+        "name": "Belfry of Kortrijk",
+        "description": "Historic bell tower on the Grote Markt and part of the city skyline.",
+        "url": "https://en.wikipedia.org/wiki/Belfry_of_Kortrijk"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kortrijk"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "hasselt": {
+    "status": "complete",
+    "city": "Hasselt",
+    "country": "Belgium",
+    "summary": {
+      "title": "Hasselt",
+      "description": "City in Belgium",
+      "extract": "Hasselt is the capital of Limburg in northeastern Belgium and a regional centre for shopping, food and culture. The city centre is compact and pedestrian-friendly, while museums, the Japanese Garden and nearby green spaces broaden the visitor experience.",
+      "url": "https://en.wikipedia.org/wiki/Hasselt"
+    },
+    "places": [
+      {
+        "name": "Japanese Garden of Hasselt",
+        "description": "Large Japanese-style garden in the city’s Capermolenpark.",
+        "url": "https://en.wikipedia.org/wiki/Japanese_Garden_of_Hasselt"
+      },
+      {
+        "name": "Jenever Museum",
+        "description": "Museum documenting the history and production of Belgian genever in Hasselt.",
+        "url": "https://en.wikipedia.org/wiki/Jenever_Museum"
+      },
+      {
+        "name": "Grote Markt",
+        "description": "Central square surrounded by historic buildings, cafes and city streets.",
+        "url": "https://en.wikipedia.org/wiki/Grote_Markt"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hasselt"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "ypres": {
+    "status": "complete",
+    "city": "Ypres",
+    "country": "Belgium",
+    "summary": {
+      "title": "Ypres",
+      "description": "City in Belgium",
+      "extract": "Ypres, also called Ieper, is a historic city in West Flanders whose centre was rebuilt after the First World War. The Cloth Hall, Menin Gate and remembrance sites connect the city’s medieval trading history with its role in the Western Front landscape.",
+      "url": "https://en.wikipedia.org/wiki/Ypres"
+    },
+    "places": [
+      {
+        "name": "Menin Gate Memorial",
+        "description": "Memorial at the eastern entrance to Ypres dedicated to Commonwealth soldiers missing in the First World War.",
+        "url": "https://en.wikipedia.org/wiki/Menin_Gate_Memorial"
+      },
+      {
+        "name": "Cloth Hall of Ypres",
+        "description": "Reconstructed medieval hall and landmark on the Grote Markt.",
+        "url": "https://en.wikipedia.org/wiki/Cloth_Hall_of_Ypres"
+      },
+      {
+        "name": "In Flanders Fields Museum",
+        "description": "Museum in the Cloth Hall presenting the history and memory of the First World War in the region.",
+        "url": "https://en.wikipedia.org/wiki/In_Flanders_Fields_Museum"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ypres"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "tournai": {
+    "status": "complete",
+    "city": "Tournai",
+    "country": "Belgium",
+    "summary": {
+      "title": "Tournai",
+      "description": "City in Belgium",
+      "extract": "Tournai is one of Belgium’s oldest cities, located in Wallonia near the French border on the Scheldt River. Its historic centre is marked by a Romanesque-Gothic cathedral, a medieval belfry and a large market square surrounded by civic and religious heritage.",
+      "url": "https://en.wikipedia.org/wiki/Tournai"
+    },
+    "places": [
+      {
+        "name": "Notre-Dame Cathedral of Tournai",
+        "description": "Major Romanesque-Gothic cathedral and UNESCO World Heritage landmark.",
+        "url": "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral_of_Tournai"
+      },
+      {
+        "name": "Belfry of Tournai",
+        "description": "Medieval bell tower overlooking the city and recognised as a UNESCO site.",
+        "url": "https://en.wikipedia.org/wiki/Belfry_of_Tournai"
+      },
+      {
+        "name": "Grand Place of Tournai",
+        "description": "Central square with historic buildings, cafes and the city’s main urban activity.",
+        "url": "https://en.wikipedia.org/wiki/Grand_Place_of_Tournai"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tournai"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "genk": {
+    "status": "complete",
+    "city": "Genk",
+    "country": "Belgium",
+    "summary": {
+      "title": "Genk",
+      "description": "City in Belgium",
+      "extract": "Genk is a city in Limburg that grew through coal mining and migration and later developed into a centre for culture, design and green recreation. Former industrial sites, multicultural neighbourhoods and nearby nature reserves give Genk a varied urban and regional landscape.",
+      "url": "https://en.wikipedia.org/wiki/Genk"
+    },
+    "places": [
+      {
+        "name": "C-mine",
+        "description": "Redeveloped former coal mine complex with cultural venues, exhibitions and a distinctive tower.",
+        "url": "https://en.wikipedia.org/wiki/C-mine"
+      },
+      {
+        "name": "Bokrijk",
+        "description": "Open-air museum and park near Genk presenting historic buildings and regional rural life.",
+        "url": "https://en.wikipedia.org/wiki/Bokrijk"
+      },
+      {
+        "name": "Hoge Kempen National Park",
+        "description": "Protected nature area in Limburg with heathland, forests and walking routes near Genk.",
+        "url": "https://en.wikipedia.org/wiki/Hoge_Kempen_National_Park"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Genk"
+    },
+    "updatedAt": "2026-11-30"
+  },
+  "durbuy": {
+    "status": "complete",
+    "city": "Durbuy",
+    "country": "Belgium",
+    "summary": {
+      "title": "Durbuy",
+      "description": "City in Belgium",
+      "extract": "Durbuy is a small historic town in Wallonia’s Ardennes, set in a bend of the Ourthe River. Its narrow streets, stone houses, castle and surrounding hills create a compact walking destination with a strong medieval appearance and outdoor character.",
+      "url": "https://en.wikipedia.org/wiki/Durbuy"
+    },
+    "places": [
+      {
+        "name": "Durbuy Castle",
+        "description": "Castle overlooking the Ourthe and the historic town centre.",
+        "url": "https://en.wikipedia.org/wiki/Durbuy_Castle"
+      },
+      {
+        "name": "Ourthe River",
+        "description": "River whose bend frames Durbuy and supports the town’s landscape and outdoor activities.",
+        "url": "https://en.wikipedia.org/wiki/Ourthe_River"
+      },
+      {
+        "name": "Halle aux blés",
+        "description": "Historic timber-framed building in the old town, also known as the Spanish House.",
+        "url": "https://en.wikipedia.org/wiki/Halle_aux_blés"
+      }
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Durbuy"
+    },
+    "updatedAt": "2026-11-30"
   }
 }
