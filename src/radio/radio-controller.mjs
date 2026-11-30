@@ -119,6 +119,18 @@ export function createRadioController({
     });
   }
 
+  function renderStationName(name, suffix) {
+    const stationName = elements.stationName;
+    if (!stationName) return;
+    if (typeof stationName.replaceChildren !== "function" || !stationName.ownerDocument) {
+      stationName.textContent = `${name}${suffix}`;
+      return;
+    }
+    const suffixElement = stationName.ownerDocument.createElement("small");
+    suffixElement.textContent = suffix;
+    stationName.replaceChildren(stationName.ownerDocument.createTextNode(name), suffixElement);
+  }
+
   function setRadio(nextIndex = 0, shouldPlay = radioPlaying, options = {}) {
     const radios = availableStations();
     clearRetryTimer();
@@ -135,7 +147,7 @@ export function createRadioController({
     if (!radios.length) {
       audio.removeAttribute("src");
       audio.load();
-      elements.stationName.innerHTML = "NO SIGNAL<small> --</small>";
+      renderStationName("NO SIGNAL", " --");
       if (elements.radioSummaryName) elements.radioSummaryName.textContent = "No local radio";
       elements.lcdMeta.textContent = "-- · NO SIGNAL";
       elements.play.disabled = true;
@@ -151,7 +163,7 @@ export function createRadioController({
     elements.radioSummaryPrevious?.toggleAttribute("disabled", radios.length < 2);
     elements.radioSummaryNext?.toggleAttribute("disabled", radios.length < 2);
     const station = radios[radioIndex];
-    elements.stationName.innerHTML = `${station.name}<small> FM</small>`;
+    renderStationName(station.name, " FM");
     if (elements.radioSummaryName) elements.radioSummaryName.textContent = station.name;
     elements.lcdMeta.textContent = `CH-${String(radioIndex + 1).padStart(2, "0")} · ${getCity().name.toUpperCase().slice(0, 12)}`;
     elements.stereoLed.classList.add("is-active");

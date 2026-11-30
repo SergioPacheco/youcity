@@ -38,7 +38,10 @@ const mockWindow = {
 
 global.window = mockWindow;
 global.document = mockWindow.document;
-global.navigator = { userAgent: "test" };
+Object.defineProperty(globalThis, "navigator", {
+  configurable: true,
+  value: { userAgent: "test" }
+});
 global.localStorage = mockWindow.localStorage;
 global.dataLayer = [];
 

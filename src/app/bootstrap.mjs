@@ -1139,14 +1139,24 @@ export function startApplication() {
    * Exibe erro quando catálogo não carrega
    */
   function showCatalogError() {
-    // UI amigável quando catálogo não carrega
-    elements.app.innerHTML = `
-      <section class="catalog-error" role="alert">
-        <h1>Ops!</h1>
-        <p>Could not load the city catalog. Check your connection and reload the page.</p>
-        <button type="button" onclick="location.reload()">Try again</button>
-      </section>
-    `;
+    const document = elements.app?.ownerDocument;
+    if (!document || !elements.app) return;
+
+    const errorSection = document.createElement("section");
+    errorSection.className = "catalog-error";
+    errorSection.setAttribute("role", "alert");
+
+    const heading = document.createElement("h1");
+    heading.textContent = "Ops!";
+    const message = document.createElement("p");
+    message.textContent = "Could not load the city catalog. Check your connection and reload the page.";
+    const reloadButton = document.createElement("button");
+    reloadButton.type = "button";
+    reloadButton.textContent = "Try again";
+    reloadButton.addEventListener("click", () => document.defaultView?.location.reload());
+
+    errorSection.append(heading, message, reloadButton);
+    elements.app.replaceChildren(errorSection);
   }
 
   // -----------------------------------------------------------------------------

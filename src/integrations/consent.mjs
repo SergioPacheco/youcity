@@ -252,7 +252,8 @@ function createConsentSettings(global = globalThis) {
   modal.className = "consent-settings";
   modal.setAttribute("role", "dialog");
   modal.setAttribute("aria-modal", "true");
-  modal.setAttribute("aria-label", "Privacy preferences");
+  modal.setAttribute("aria-labelledby", "consent-settings-title");
+  modal.setAttribute("aria-describedby", "consent-settings-description");
 
   modal.innerHTML = `
     <div class="consent-settings-overlay"></div>
@@ -268,21 +269,23 @@ function createConsentSettings(global = globalThis) {
 
       <span class="consent-eyebrow">YOUCITY</span>
 
-      <h2>Privacy preferences</h2>
+      <h2 id="consent-settings-title">Privacy preferences</h2>
 
-      <p class="consent-settings-intro">
+      <p id="consent-settings-description" class="consent-settings-intro">
         Choose how YouCity may use analytics and advertising technologies.
       </p>
 
       <div class="consent-setting">
         <div>
-          <strong>Analytics</strong>
-          <p>Helps us understand how people use YouCity.</p>
+          <strong id="consent-analytics-label">Analytics</strong>
+          <p id="consent-analytics-description">Helps us understand how people use YouCity.</p>
         </div>
         <label class="consent-switch">
           <input
             type="checkbox"
             id="consent-analytics"
+            aria-labelledby="consent-analytics-label"
+            aria-describedby="consent-analytics-description"
             ${analyticsGranted ? "checked" : ""}
           >
           <span class="consent-switch-slider"></span>
@@ -291,13 +294,15 @@ function createConsentSettings(global = globalThis) {
 
       <div class="consent-setting">
         <div>
-          <strong>Advertising</strong>
-          <p>Allows advertising measurement and personalization.</p>
+          <strong id="consent-advertising-label">Advertising</strong>
+          <p id="consent-advertising-description">Allows advertising measurement and personalization.</p>
         </div>
         <label class="consent-switch">
           <input
             type="checkbox"
             id="consent-advertising"
+            aria-labelledby="consent-advertising-label"
+            aria-describedby="consent-advertising-description"
             ${advertisingGranted ? "checked" : ""}
           >
           <span class="consent-switch-slider"></span>
@@ -335,6 +340,7 @@ function createConsentSettings(global = globalThis) {
     </div>
   `;
 
+  const previouslyFocusedElement = document.activeElement;
   document.body.appendChild(modal);
 
   // Show with animation
@@ -353,15 +359,38 @@ function createConsentSettings(global = globalThis) {
   const analyticsCheckbox = modal.querySelector("#consent-analytics");
   const advertisingCheckbox = modal.querySelector("#consent-advertising");
 
+  const focusableSelector = 'button:not([disabled]), input:not([disabled]), [href], [tabindex]:not([tabindex="-1"])';
+  const handleKeyDown = (event) => {
+    if (event.key === "Escape") {
+      closeSettings();
+      return;
+    }
+    if (event.key !== "Tab") return;
+    const focusable = [...modal.querySelectorAll(focusableSelector)];
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  };
+
   function closeSettings() {
     document.removeEventListener("keydown", handleKeyDown);
     modal.classList.remove("is-visible");
     modal.classList.add("consent-settings-hidden");
+    if (previouslyFocusedElement?.isConnected !== false) previouslyFocusedElement?.focus?.();
     setTimeout(() => modal.remove(), 300);
   }
 
   closeBtn?.addEventListener("click", closeSettings);
   overlay?.addEventListener("click", closeSettings);
+  closeBtn?.focus?.();
+  document.addEventListener("keydown", handleKeyDown);
 
   rejectBtn?.addEventListener("click", () => {
     rejectAll(global);
@@ -387,14 +416,6 @@ function createConsentSettings(global = globalThis) {
     applyConsent(nextConsent, global);
     closeSettings();
   });
-
-  // Close on ESC key
-  const handleKeyDown = (event) => {
-    if (event.key === "Escape") {
-      closeSettings();
-    }
-  };
-  document.addEventListener("keydown", handleKeyDown);
 
   return modal;
 }

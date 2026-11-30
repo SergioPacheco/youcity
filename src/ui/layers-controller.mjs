@@ -21,19 +21,26 @@ export function createLayersController({ document, elements, onBeforeDrawerOpen 
     }
   }
 
+  function isNativeModal(layer) {
+    return layer === elements.mapModal && typeof layer?.showModal === "function" && typeof layer?.close === "function";
+  }
+
   function close(layer) {
     if (!layer) return;
+    if (isNativeModal(layer) && layer.open) layer.close();
     layer.classList.remove("is-open");
-    layer.setAttribute("aria-hidden", "true");
+    if (!isNativeModal(layer)) layer.setAttribute("aria-hidden", "true");
     if (layer === elements.travelDrawer) elements.travelButton?.setAttribute("aria-expanded", "false");
     if (layer._focusTrapHandler) {
       layer.removeEventListener("keydown", layer._focusTrapHandler);
       delete layer._focusTrapHandler;
     }
-    if (previouslyFocusedElement) {
-      previouslyFocusedElement.focus();
-      previouslyFocusedElement = null;
+    if (layer._nativeCancelHandler) {
+      layer.removeEventListener("cancel", layer._nativeCancelHandler);
+      delete layer._nativeCancelHandler;
     }
+    if (previouslyFocusedElement?.isConnected !== false) previouslyFocusedElement?.focus();
+    previouslyFocusedElement = null;
   }
 
   function open(layer) {
@@ -48,13 +55,24 @@ export function createLayersController({ document, elements, onBeforeDrawerOpen 
     });
     previouslyFocusedElement = activeInsideAnotherLayer ? null : activeElement;
     if (activeInsideAnotherLayer) activeElement.blur();
+    const nativeModal = isNativeModal(layer);
+    if (nativeModal && !layer.open) layer.showModal();
     layer.classList.add("is-open");
-    layer.setAttribute("aria-hidden", "false");
+    if (!nativeModal) layer.setAttribute("aria-hidden", "false");
     if (layer === elements.travelDrawer) elements.travelButton?.setAttribute("aria-expanded", "true");
 
     const panel = layer.querySelector(".drawer-panel, .about-card, .map-card");
     const focusable = getFocusableElements(panel || layer);
-    if (focusable.length) setTimeout(() => focusable[0].focus(), 100);
+    if (focusable.length && !nativeModal) setTimeout(() => focusable[0].focus(), 100);
+    if (nativeModal) {
+      layer._nativeCancelHandler = (event) => {
+        event.preventDefault();
+        close(layer);
+      };
+      layer.addEventListener("cancel", layer._nativeCancelHandler);
+      if (focusable.length) setTimeout(() => focusable[0].focus(), 0);
+      return;
+    }
     layer._focusTrapHandler = (event) => {
       if (event.key === "Tab") trapFocus(event, panel || layer);
     };

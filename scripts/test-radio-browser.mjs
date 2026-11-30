@@ -156,7 +156,14 @@ const radioElements = {
   play: { querySelector: () => ({ style: {} }), setAttribute() {}, disabled: false },
   equalizer: { classList: { toggle() {} } },
   radioSummaryPlay: { setAttribute() {}, textContent: "" },
-  stationName: { innerHTML: "" },
+  stationName: {
+    textContent: "",
+    ownerDocument: {
+      createElement: () => ({ textContent: "" }),
+      createTextNode: (text) => ({ textContent: text })
+    },
+    replaceChildren(...children) { this.children = children; }
+  },
   lcdMeta: { textContent: "" },
   stereoLed: { classList: { add() {}, remove() {} } },
   rdsLed: { classList: { toggle() {} } },
@@ -187,7 +194,7 @@ const sourceBeforeDiscovery = audio.src;
 const loadCountBeforeDiscovery = audioLoadCount;
 const playCountBeforeDiscovery = audioPlayCount;
 assert.equal(playingStation.stationRef, "catalog:sao-paulo:0");
-stationRepository.mergeDiscoveredStations([{ stationuuid: "additional", name: "Local discovery", url: "https://radio.example/additional" }]);
+stationRepository.mergeDiscoveredStations([{ stationuuid: "additional", name: "Local <discovery>", url: "https://radio.example/additional" }]);
 assert.equal(radioController.getCurrentStation().stationRef, playingStation.stationRef, "discovery must not change the current station");
 assert.equal(audio.src, sourceBeforeDiscovery, "discovery must not change the playing stream");
 assert.equal(audioLoadCount, loadCountBeforeDiscovery, "discovery must not reload audio");
@@ -197,6 +204,8 @@ const additionalStation = stationRepository.getDiscoveredStations()[0];
 radioController.playStation(additionalStation);
 assert.equal(radioController.getIndex(), 1, "a discovered station should be playable after catalog stations");
 assert.deepEqual(radioController.getCurrentStation(), additionalStation);
+assert.equal(radioElements.stationName.children[0].textContent, "Local <discovery>");
+assert.equal(radioElements.stationName.children[1].textContent, " FM");
 assert.equal(typeof radioController.setAdditionalStations, "undefined");
 
 function browserElement() {
