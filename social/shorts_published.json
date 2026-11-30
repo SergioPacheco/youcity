@@ -1468,5 +1468,20 @@
     },
     "url": "https://youcity.app/city/atlanta?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=atlanta",
     "clip_id": "atlanta-01"
+  },
+  {
+    "city_slug": "taipei",
+    "city_name": "Taipei",
+    "country": "Taiwan",
+    "video_path": "out/shorts/2026-11-30/taipei-01.mp4",
+    "video_size_mb": 2.25,
+    "radio_name": "飛碟聯播網 UFO Network",
+    "published_at": "2026-11-30T02:27:37.504807+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1159270460143001"
+    },
+    "url": "https://youcity.app/city/taipei?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=taipei",
+    "clip_id": "taipei-01"
   }
 ]
