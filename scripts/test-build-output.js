@@ -95,6 +95,15 @@ for (const file of blogDocuments) {
   }
 }
 
+for (const file of ["index.html", "privacy.html", "terms.html", "city/sao-paulo.html", ...blogDocuments]) {
+  const source = readFileSync(resolve(OUTPUT_DIR, file), "utf8");
+  if (/<!-- @include /.test(source) || !/gtag\("consent", "default"/.test(source) || !/ns\.html\?id=GTM-M64MQRNM/.test(source)) {
+    console.log(`  ✗ ${file} — analytics partials were not injected`);
+    process.exitCode = 1;
+  }
+}
+if (!process.exitCode) console.log("  ✓ analytics partials injected in every published page type");
+
 const sitemap = readFileSync(resolve(OUTPUT_DIR, "sitemap.xml"), "utf8");
 for (const path of blogPaths) {
   if (!sitemap.includes(`https://youcity.app${path}`)) {

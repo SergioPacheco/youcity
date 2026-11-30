@@ -11,6 +11,7 @@ const { dirname, join, resolve, relative } = require("node:path");
 const { loadCatalog: loadCanonicalCatalog } = require("./load-catalog");
 const { buildBlog } = require("./build-blog");
 const { slugify } = require("../src/core/url.mjs");
+const { injectPartials } = require("./html-partials");
 
 const ROOT_DIR = resolve(__dirname, "..");
 const OUTPUT_DIR = resolve(ROOT_DIR, "dist");
@@ -731,7 +732,7 @@ function main() {
     if (!existsSync(source)) {
       throw new Error(`Required static page not found: ${file}`);
     }
-    writeFileSync(destination, prepareStaticHtmlPage(readFileSync(source, "utf8"), file));
+    writeFileSync(destination, prepareStaticHtmlPage(injectPartials(readFileSync(source, "utf8")), file));
   }
 
   const blogBuild = buildBlog({
@@ -744,7 +745,7 @@ function main() {
   });
 
   const baseHtml = versionStaticAssets(
-    injectRuntimeBasePath(rewriteInternalPaths(readFileSync(resolve(ROOT_DIR, "index.html"), "utf8")))
+    injectRuntimeBasePath(rewriteInternalPaths(injectPartials(readFileSync(resolve(ROOT_DIR, "index.html"), "utf8"))))
   );
   writeFileSync(join(OUTPUT_DIR, "index.html"), renderPage(baseHtml, homeSeo(catalog), homeFallback(catalog), { catalog }));
 

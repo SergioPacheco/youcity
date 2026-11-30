@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { createRequire } from "node:module";
 
 const root = resolve(import.meta.dirname, "..");
 const bootstrap = readFileSync(resolve(root, "src/app/bootstrap.mjs"), "utf8");
@@ -14,7 +15,8 @@ assert.doesNotMatch(initialization, /renderGrid\(\)/);
 assert.match(bootstrap, /onBeforeDrawerOpen:\s*\(\)\s*=>\s*resetForOpen\(\)/);
 
 const video = readFileSync(resolve(root, "src/player/video-controller.mjs"), "utf8");
-const html = readFileSync(resolve(root, "index.html"), "utf8");
+const { injectPartials } = createRequire(import.meta.url)("./html-partials.js");
+const html = injectPartials(readFileSync(resolve(root, "index.html"), "utf8"));
 // Varredura sem os blocos <noscript>: fallbacks legítimos de CSS não devem
 // ser confundidos com render-blocking.
 const htmlActive = html.replace(/<noscript>[\s\S]*?<\/noscript>/g, "");

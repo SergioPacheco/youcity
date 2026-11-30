@@ -24,7 +24,9 @@ For the quick interactive preview, serve the project root:
 python3 -m http.server 4173
 ```
 
-Then open `http://localhost:4173`.
+Then open `http://localhost:4173`. This preview runs without Consent Mode and
+Google Tag Manager: the shared snippets in `partials/` are injected only by the
+build, through `<!-- @include name -->` markers.
 
 To preview the same SEO output that will be deployed to Cloudflare Pages:
 

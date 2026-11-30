@@ -1,6 +1,7 @@
 const { existsSync, mkdirSync, readFileSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
 const { slugify: slugifyCity } = require("../src/core/url.mjs");
+const { injectPartials } = require("./html-partials");
 const {
   escapeHtml,
   loadBlogArticles,
@@ -151,7 +152,7 @@ function renderBlogIndex({ template, articles, siteUrl, sitePath = "" }) {
   const canonical = absoluteUrl(siteUrl, sitePath, BLOG_PATH);
   const socialImage = absoluteUrl(siteUrl, sitePath, articles[0]?.image || "/assets/hero-saopaulo.webp");
   const content = `<section class="blog-index-intro"><p class="blog-eyebrow">YOUCITY JOURNAL</p><h1>Travel inspiration</h1><p>Discover destinations through real city videos and local radio. Start with the feeling of a place, then decide what is worth exploring in person.</p></section><section aria-labelledby="blog-list-heading"><h2 id="blog-list-heading" class="blog-section-heading">Latest stories</h2><div class="blog-grid">${articles.map((article) => articleCard(article, sitePath)).join("")}</div></section>`;
-  return fillTemplate(template, commonReplacements({
+  return fillTemplate(injectPartials(template), commonReplacements({
     title,
     description: BLOG_DESCRIPTION,
     canonical,
@@ -172,7 +173,7 @@ function renderBlogPost({ template, article, relations, siteUrl, sitePath = "" }
   const related = relations.posts.length ? `<section class="blog-related" aria-labelledby="related-heading"><h2 id="related-heading">Keep exploring</h2><div class="blog-related__grid">${relations.posts.map((relatedArticle) => articleCard(relatedArticle, sitePath)).join("")}</div></section>` : "";
   const sources = article.sources?.length ? `<section class="blog-sources" aria-labelledby="sources-heading"><h2 id="sources-heading">Sources and notes</h2><ul>${article.sources.map((source, index) => `<li><a href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">Verified source ${index + 1} <span aria-hidden="true">↗</span></a></li>`).join("")}</ul></section>` : "";
   const content = `<article class="blog-article"><div class="blog-article__inner">${renderBreadcrumb(article, siteUrl, sitePath)}<header class="blog-article__header"><p class="blog-eyebrow">YOUCITY JOURNAL</p><h1>${escapeHtml(article.title)}</h1><p class="blog-article__description">${escapeHtml(article.description)}</p><p class="blog-article__byline">By ${escapeHtml(article.author)} · <time datetime="${escapeHtml(article.datePublished)}">${escapeHtml(formatDate(article.datePublished))}</time></p></header><figure class="blog-article__cover">${coverMarkup(article, sitePath)}<figcaption>${escapeHtml(article.imageCredit || article.imageAlt)}</figcaption></figure><div class="blog-article__body">${renderMarkdown(article.body, { sitePath, sourcePath: article.sourcePath })}</div><section class="blog-cta" aria-labelledby="blog-cta-heading"><p class="blog-eyebrow">CONTINUE THE JOURNEY</p><h2 id="blog-cta-heading">Explore the destination yourself.</h2><div class="blog-cta__links">${cityLinks}</div></section>${sources}${related}</div></article>`;
-  return fillTemplate(template, commonReplacements({
+  return fillTemplate(injectPartials(template), commonReplacements({
     title,
     description: article.description,
     canonical,
