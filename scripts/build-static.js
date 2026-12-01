@@ -9,7 +9,7 @@ const { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeF
 const { spawnSync } = require("node:child_process");
 const { dirname, join, resolve, relative } = require("node:path");
 const { loadCatalog: loadCanonicalCatalog } = require("./load-catalog");
-const { buildBlog } = require("./build-blog");
+const { buildBlog, renderBlogDrawerCards } = require("./build-blog");
 const { slugify } = require("../src/core/url.mjs");
 const { injectPartials } = require("./html-partials");
 
@@ -744,9 +744,10 @@ function main() {
     now: new Date()
   });
 
-  const baseHtml = versionStaticAssets(
-    injectRuntimeBasePath(rewriteInternalPaths(injectPartials(readFileSync(resolve(ROOT_DIR, "index.html"), "utf8"))))
-  );
+  const appTemplate = rewriteInternalPaths(injectPartials(readFileSync(resolve(ROOT_DIR, "index.html"), "utf8")));
+  const baseHtml = versionStaticAssets(injectRuntimeBasePath(
+    appTemplate.replace("<!-- BLOG_DRAWER_CARDS -->", renderBlogDrawerCards(blogBuild.articles, SITE_PATH))
+  ));
   writeFileSync(join(OUTPUT_DIR, "index.html"), renderPage(baseHtml, homeSeo(catalog), homeFallback(catalog), { catalog }));
 
   catalog.forEach((city, index) => {

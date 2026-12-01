@@ -147,6 +147,13 @@ function articleCard(article, sitePath) {
   return `<article class="blog-card"><a class="blog-card__link" href="${escapeHtml(joinSitePath(sitePath, `/blog/${article.slug}`))}"><img class="blog-card__image" src="${escapeHtml(cardImage.src)}" srcset="${escapeHtml(cardImage.srcset)}" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) 45vw, 30vw" width="1440" height="960" loading="lazy" alt="${escapeHtml(article.imageAlt)}" /><span class="blog-card__content"><span class="blog-card__eyebrow">${escapeHtml(formatDate(article.datePublished))}</span><h2 class="blog-card__title">${escapeHtml(article.title)}</h2><span class="blog-card__description">${escapeHtml(article.description)}</span><span class="blog-card__read">Open article <span aria-hidden="true">↗</span></span></span></a></article>`;
 }
 
+function renderBlogDrawerCards(articles, sitePath = "") {
+  return articles.map((article) => {
+    const image = imageVariants(article.image, sitePath);
+    return `<a class="blog-drawer-card" data-blog-cities="${escapeHtml((article.relatedCities || []).join(" "))}" href="${escapeHtml(joinSitePath(sitePath, `/blog/${article.slug}`))}"><img src="${escapeHtml(image.src)}" srcset="${escapeHtml(image.srcset)}" sizes="(max-width: 600px) 140px, 180px" width="1440" height="960" loading="lazy" alt="${escapeHtml(article.imageAlt)}" /><span class="blog-drawer-card__copy"><span class="blog-drawer-card__title">${escapeHtml(article.title)}</span><span class="blog-drawer-card__description">${escapeHtml(article.description)}</span><span class="blog-drawer-card__read">Read article</span></span></a>`;
+  }).join("");
+}
+
 function renderBlogIndex({ template, articles, siteUrl, sitePath = "" }) {
   const title = "Travel inspiration | YouCity";
   const canonical = absoluteUrl(siteUrl, sitePath, BLOG_PATH);
@@ -215,6 +222,7 @@ function buildBlog({ rootDir, outputDir, siteUrl, sitePath = "", catalog, now = 
 
 module.exports = {
   buildBlog,
+  renderBlogDrawerCards,
   articleJsonLd,
   listingJsonLd,
   renderBlogIndex,

@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
+const require = createRequire(import.meta.url);
+const { JSDOM } = require('jsdom');
+const { renderBlogDrawerCards } = require('./build-blog.js');
+const articles = [
+ {slug:'paris-walk',title:'Paris walk',description:'Walk by the river.',image:'/assets/blog/paris-seine-walk-1440.webp',imageAlt:'Paris riverfront',relatedCities:['paris']},
+ {slug:'london-walk',title:'London walk',description:'A city walk.',image:'/assets/blog/london-westminster-1440.webp',imageAlt:'London street',relatedCities:['london']}
+];
+assert.equal(typeof renderBlogDrawerCards, 'function', 'build must render the drawer from published articles');
+const cards = renderBlogDrawerCards(articles, '/preview');
+const dom = new JSDOM(`<a id="blog-link" href="/preview/blog/" aria-expanded="false">Blog</a><section id="blog-drawer" aria-hidden="true"><div data-close-blog></div><div class="drawer-panel"><button data-close-blog>Close</button><div id="blog-drawer-posts">${cards}</div></div></section><section id="other"><div class="drawer-panel"><button>Other</button></div></section>`);
+const { document } = dom.window;
+assert.equal(document.querySelectorAll('[data-blog-cities]').length,2);
+assert.equal(document.querySelector('[data-blog-cities] a')?.getAttribute('href') || document.querySelector('a[href="/preview/blog/paris-walk"]')?.getAttribute('href'), '/preview/blog/paris-walk');
+assert.match(cards,/paris-seine-walk-640\.webp/);
+const { createLayersController } = await import('../src/ui/layers-controller.mjs');
+const { createBlogDrawer } = await import('../src/ui/blog-drawer.mjs');
+const button=document.querySelector('#blog-link'), drawer=document.querySelector('#blog-drawer');
+const layers=createLayersController({document,elements:{blogDrawer:drawer,blogButton:button,drawer:document.querySelector('#other')}});
+let city='london';
+createBlogDrawer({button,drawer,posts:document.querySelector('#blog-drawer-posts'),layers,getCitySlug:()=>city});
+button.focus();
+const click=new dom.window.MouseEvent('click',{bubbles:true,cancelable:true});button.dispatchEvent(click);
+assert.equal(click.defaultPrevented,true);
+assert.equal(drawer.getAttribute('aria-hidden'),'false');assert.equal(button.getAttribute('aria-expanded'),'true');
+assert.match(document.querySelector('#blog-drawer-posts').firstElementChild.textContent,/London walk/);
+const escape=new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true});drawer.dispatchEvent(escape);
+assert.equal(drawer.getAttribute('aria-hidden'),'true');assert.equal(button.getAttribute('aria-expanded'),'false');assert.equal(document.activeElement,button);
+city='paris';button.click();assert.match(document.querySelector('#blog-drawer-posts').firstElementChild.textContent,/Paris walk/);
+layers.open(document.querySelector('#other'));assert.equal(drawer.getAttribute('aria-hidden'),'true');assert.equal(button.getAttribute('aria-expanded'),'false');
+button.click();drawer.querySelector('[data-close-blog]').click();assert.equal(drawer.getAttribute('aria-hidden'),'true');
+button.click();drawer.querySelector('button').click();assert.equal(drawer.getAttribute('aria-hidden'),'true');
+let applicationShortcut=false;document.addEventListener('keydown',()=>{applicationShortcut=true;});
+button.click();drawer.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}));assert.equal(applicationShortcut,false);
+await new Promise(resolve=>setTimeout(resolve,120));
+assert.equal(document.activeElement,drawer.querySelector('button'));
+const last=drawer.querySelectorAll('a');last[last.length-1].focus();
+last[last.length-1].dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Tab',bubbles:true,cancelable:true}));
+assert.equal(document.activeElement,drawer.querySelector('button'),'Tab must wrap inside the drawer');
+drawer.querySelector('button').dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Tab',shiftKey:true,bubbles:true,cancelable:true}));
+assert.equal(document.activeElement,last[last.length-1],'Shift+Tab must wrap inside the drawer');
+drawer.querySelector('button').click();
+await new Promise(resolve=>setTimeout(resolve,120));assert.equal(document.activeElement,button,'closed drawers must not steal focus');
+const index=readFileSync(new URL('../index.html',import.meta.url),'utf8');assert.match(index,/id="blog-drawer"/);assert.match(index,/aria-controls="blog-drawer"/);
+console.log('Blog drawer tests passed: generated links, city priority, close routes, focus and layer exclusivity.');

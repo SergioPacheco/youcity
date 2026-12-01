@@ -133,11 +133,11 @@
       .source-link svg { width: 14px; }
       .city-info { display: flex; gap: 16px; margin-top: 12px; }
       .rail { display: none; }
-      .city-drawer, .travel-drawer, .about-modal { position: fixed; z-index: 30; inset: 0; visibility: hidden; pointer-events: none; }
-      .city-drawer.is-open, .travel-drawer.is-open, .about-modal.is-open { visibility: visible; pointer-events: auto; }
+      .city-drawer, .travel-drawer, .blog-drawer, .about-modal { position: fixed; z-index: 30; inset: 0; visibility: hidden; pointer-events: none; }
+      .city-drawer.is-open, .travel-drawer.is-open, .blog-drawer.is-open, .about-modal.is-open { visibility: visible; pointer-events: auto; }
       .drawer-backdrop, .about-backdrop { position: absolute; inset: 0; opacity: 0; transition: opacity .4s; }
       .drawer-panel { position: absolute; top: 0; right: 0; bottom: 0; width: 100%; overflow-y: auto; transform: translateX(100%); transition: transform .5s cubic-bezier(.77,0,.18,1); }
-      .city-drawer.is-open .drawer-panel, .travel-drawer.is-open .drawer-panel { transform: translateX(0); }
+      .city-drawer.is-open .drawer-panel, .travel-drawer.is-open .drawer-panel, .blog-drawer.is-open .drawer-panel { transform: translateX(0); }
       .comment-assistant-modal { position: fixed; z-index: 30; inset: 0; display: grid; place-items: center; padding: 24px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease; }
       .comment-assistant-modal.is-open { opacity: 1; visibility: visible; pointer-events: auto; }
       .comment-assistant-panel { position: relative; width: min(1120px, 100%); max-height: min(860px, calc(100vh - 32px)); overflow: auto; padding: clamp(20px, 3vw, 30px); }
@@ -215,7 +215,7 @@
         </button>
 
         <div class="top-actions">
-          <a class="icon-button blog-home-link" id="blog-link" href="/blog/" aria-label="Read the YouCity blog" title="Blog — travel stories and city inspiration">
+          <a class="icon-button blog-home-link" id="blog-link" href="/blog/" aria-controls="blog-drawer" aria-expanded="false" aria-label="Open the YouCity blog" title="Blog — travel stories and city inspiration">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7h8M8 11h3M8 15h3M8 18h8"></path><rect x="14" y="10" width="3" height="5" rx=".5"></rect></svg>
           </a>
           <div class="share-fan-wrapper">
@@ -485,6 +485,21 @@
             <span>Videos by independent YouTube creators</span>
             <span>Live radio streams</span>
           </div>
+        </div>
+      </section>
+
+      <section class="blog-drawer" id="blog-drawer" aria-hidden="true" aria-labelledby="blog-drawer-title">
+        <div class="drawer-backdrop" data-close-blog></div>
+        <div class="drawer-panel blog-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="blog-drawer-title">
+          <div class="drawer-header">
+            <div><p class="blog-drawer-kicker">YOUCITY JOURNAL</p><h2 id="blog-drawer-title">Travel inspiration</h2></div>
+            <button class="drawer-close" type="button" data-close-blog aria-label="Close blog">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+            </button>
+          </div>
+          <p class="blog-drawer-intro">City stories, local atmosphere and ideas for your next trip. Choose a story to read the full article.</p>
+          <div class="blog-drawer-posts" id="blog-drawer-posts"><!-- BLOG_DRAWER_CARDS --></div>
+          <a class="blog-drawer-all" href="/blog/">View all articles</a>
         </div>
       </section>
 

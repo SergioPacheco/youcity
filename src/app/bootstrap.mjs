@@ -17,6 +17,7 @@ import { loadCommentAssistant } from "../features/comment-assistant/comment-assi
 import { createWeatherController } from "../weather/weather-controller.mjs";
 import { createLazyModuleLoader } from "../core/lazy-module.mjs";
 import { createLayersController } from "../ui/layers-controller.mjs";
+import { createBlogDrawer } from "../ui/blog-drawer.mjs";
 import { createSharingController } from "../sharing/sharing-controller.mjs";
 import { findShareComment } from "../sharing/comment-share.mjs";
 import { createNavigationController } from "../navigation/navigation-controller.mjs";
@@ -629,6 +630,7 @@ export function startApplication() {
   });
   const isCityDrawerOpen = () => elements.drawer?.classList.contains("is-open") === true;
   const { open: openLayer, close: closeLayer, closeMoreMenu } = layersController;
+  createBlogDrawer({ button: elements.blogButton, drawer: elements.blogDrawer, posts: elements.blogPosts, layers: layersController, getCitySlug: () => citySlug(currentCity().name) });
   const stay22Loader = createStay22Loader({ window, document });
 
   const travelController = createTravelController({
@@ -1511,6 +1513,7 @@ export function startApplication() {
           radioController.toggle();
           break;
         case "Escape":
+          closeLayer(elements.blogDrawer);
           closeLayer(elements.drawer);
           destroyStay22Map();
           closeLayer(elements.travelDrawer);
