@@ -1483,5 +1483,20 @@
     },
     "url": "https://youcity.app/city/taipei?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=taipei",
     "clip_id": "taipei-01"
+  },
+  {
+    "city_slug": "lisbon",
+    "city_name": "Lisbon",
+    "country": "Portugal",
+    "video_path": "out/shorts/2026-12-01/lisbon-01.mp4",
+    "video_size_mb": 2.02,
+    "radio_name": "TSF Rádio Notícias",
+    "published_at": "2026-12-01T05:40:27.304476+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1194662936314014"
+    },
+    "url": "https://youcity.app/city/lisbon?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=lisbon",
+    "clip_id": "lisbon-01"
   }
 ]
