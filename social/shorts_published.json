@@ -1498,5 +1498,20 @@
     },
     "url": "https://youcity.app/city/lisbon?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=lisbon",
     "clip_id": "lisbon-01"
+  },
+  {
+    "city_slug": "stuttgart",
+    "city_name": "Stuttgart",
+    "country": "Germany",
+    "video_path": "out/shorts/2026-12-01/stuttgart-01.mp4",
+    "video_size_mb": 2.12,
+    "radio_name": "bigFM (BW)",
+    "published_at": "2026-12-01T09:45:16.645944+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "3403745750015430"
+    },
+    "url": "https://youcity.app/city/stuttgart?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=stuttgart",
+    "clip_id": "stuttgart-01"
   }
 ]
