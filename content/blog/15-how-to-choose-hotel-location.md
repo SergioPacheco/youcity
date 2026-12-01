@@ -2,14 +2,14 @@
 title: "Before You Book the Hotel, Take a Look at the Neighbourhood"
 slug: "how-to-choose-hotel-location"
 description: "Use a practical neighbourhood checklist and virtual city exploration to compare where you might stay before booking a hotel."
-image: "/assets/blog/5-1440.webp"
-imageAlt: "Hotel entrance and pedestrian square with cafés in an urban neighbourhood"
+image: "/assets/blog/hotel-neighbourhood-entrance-1440.webp"
+imageAlt: "A hotel sign above a red-brick entrance in Amsterdam"
 author: "YouCity"
 datePublished: "2026-09-20T11:30:00-03:00"
 relatedCities: ["london"]
 relatedPosts: ["explore-a-city-virtually-before-travelling"]
 draft: false
-imageCredit: "AI-generated editorial illustration supplied for YouCity; non-documentary."
+imageCredit: "Photo by John (Giannis) Tekeridis / Pexels (Pexels License). Amsterdam, Netherlands; illustrative hotel entrance, not London."
 ctaLabel: "Explore London before choosing a base"
 ---
 

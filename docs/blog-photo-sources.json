@@ -1,5 +1,25 @@
 [
   {
+    "post": "content/blog/01-explore-a-city-virtually-before-travelling.md",
+    "asset": "virtual-travel-laptop",
+    "photographer": "Leeloo The First",
+    "source": "https://www.pexels.com/photo/magazine-credit-cards-a-laptop-and-eyeglasses-on-a-table-8937442/",
+    "download": "https://images.pexels.com/photos/8937442/pexels-photo-8937442.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "e54ab3ac162435357fb84956e417751ba041a1b26904a74894922de98825ebd2"
+  },
+  {
+    "post": "content/blog/02-discover-a-citys-atmosphere-through-local-radio.md",
+    "asset": "local-radio-listening",
+    "photographer": "Feyza Daştan",
+    "source": "https://www.pexels.com/photo/vintage-radio-on-table-25490247/",
+    "download": "https://images.pexels.com/photos/25490247/pexels-photo-25490247.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "f7f8c643f0c6efcf00f7f471c3db8ce8de0e8b95271e5f4a7942ddf587948a11"
+  },
+  {
     "post": "content/blog/03-london-before-you-go.md",
     "asset": "london-westminster",
     "photographer": "Sarah O'Shea",
@@ -98,5 +118,55 @@
     "license": "https://www.pexels.com/license/",
     "checked": "2026-12-01",
     "downloadSha256": "74afa3e2a65f6f28d1936415bb93eaf2057aeac24218b40ec043f47737fd9d80"
+  },
+  {
+    "post": "content/blog/13-paris-in-3-days.md",
+    "asset": "paris-cafe-eiffel",
+    "photographer": "gina bichsel",
+    "source": "https://www.pexels.com/photo/a-cafe-and-the-street-with-the-eiffel-tower-in-the-background-paris-france-24186967/",
+    "download": "https://images.pexels.com/photos/24186967/pexels-photo-24186967.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "b12043dc201707594a4c62428dc9f429cdbf9ac4d5dae7bcdb6f056f21217987"
+  },
+  {
+    "post": "content/blog/14-lisbon-or-porto.md",
+    "asset": "porto-douro-bridge",
+    "photographer": "Sergei Gussev",
+    "source": "https://www.pexels.com/photo/view-of-the-ponte-dom-luis-i-in-porto-portugal-20321693/",
+    "download": "https://images.pexels.com/photos/20321693/pexels-photo-20321693.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "735ca63464bd686359df6e1ca073fce5f5ba9fc9832b0a6759651385d080c0d1"
+  },
+  {
+    "post": "content/blog/15-how-to-choose-hotel-location.md",
+    "asset": "hotel-neighbourhood-entrance",
+    "photographer": "John (Giannis) Tekeridis",
+    "source": "https://www.pexels.com/photo/hotel-logo-near-entrance-15374541/",
+    "download": "https://images.pexels.com/photos/15374541/pexels-photo-15374541.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "885f011bad2e5396ad3518aaccd4f35314134ef935c58e6a041e2af61bf06d0a"
+  },
+  {
+    "post": "content/blog/16-plan-weekend-city-break.md",
+    "asset": "weekend-travel-essentials",
+    "photographer": "Rachel Claire",
+    "source": "https://www.pexels.com/photo/traveler-set-with-diary-and-map-4993240/",
+    "download": "https://images.pexels.com/photos/4993240/pexels-photo-4993240.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "2fc0d27156b376a36a2e70a68c30d5faae7413290cdc8f5871d5166c0c8c8a18"
+  },
+  {
+    "post": "content/blog/17-plan-self-guided-city-walk.md",
+    "asset": "london-self-guided-walk",
+    "photographer": "Dylan Bueltel",
+    "source": "https://www.pexels.com/photo/low-angle-photo-of-people-walking-on-street-near-white-concrete-buildings-5625931/",
+    "download": "https://images.pexels.com/photos/5625931/pexels-photo-5625931.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "4dec25c989bf1b323d65c34e80829e59e5dd09d255154ef15225f499451e0efc"
   }
 ]

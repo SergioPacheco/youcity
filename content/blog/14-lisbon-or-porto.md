@@ -2,15 +2,15 @@
 title: "Lisbon or Porto? Find Your Kind of City Break"
 slug: "lisbon-or-porto"
 description: "Compare the shape of a short Portugal city break and choose between Lisbon and Porto based on the trip you want."
-image: "/assets/blog/3-1440.webp"
-imageAlt: "Split illustration of Lisbon and Porto streets, waterfronts, and bridges"
+image: "/assets/blog/porto-douro-bridge-1440.webp"
+imageAlt: "Dom Luís I Bridge and the Douro riverfront in Porto"
 author: "YouCity"
 datePublished: "2026-09-20T11:15:00-03:00"
 relatedCities: ["lisbon"]
 relatedPosts: ["plan-weekend-city-break", "plan-self-guided-city-walk"]
 draft: false
 sources: ["https://www.visitlisboa.com/en/places/alfama", "https://www.visitlisboa.com/en/regions/belem", "https://visitporto.travel/en-GB/districts/historic"]
-imageCredit: "AI-generated editorial illustration supplied for YouCity; non-documentary."
+imageCredit: "Photo by Sergei Gussev / Pexels (Pexels License). Porto, Portugal; depicts the Porto side of the comparison."
 ctaLabel: "Explore Lisbon on YouCity"
 ---
 

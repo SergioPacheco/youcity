@@ -2,14 +2,14 @@
 title: "How to Explore a City Virtually Before Travelling"
 slug: "explore-a-city-virtually-before-travelling"
 description: "Use real street videos and local radio to notice a destination's pace, texture, and atmosphere before choosing where to go."
-image: "/assets/blog/1-1440.webp"
-imageAlt: "Laptop displaying a city street scene beside a coffee cup and travel notebook"
+image: "/assets/blog/virtual-travel-laptop-1440.webp"
+imageAlt: "A laptop displaying a map beside a travel magazine and glasses"
 author: "Sergio Pacheco"
 datePublished: "2026-09-20T10:00:00-03:00"
 relatedCities: ["london"]
 relatedPosts: ["discovering-a-citys-atmosphere-through-local-radio"]
 draft: false
-imageCredit: "AI-generated editorial illustration supplied for YouCity; non-documentary."
+imageCredit: "Photo by Leeloo The First / Pexels (Pexels License). Travel-planning still life."
 ctaLabel: "Explore London on YouCity"
 ---
 

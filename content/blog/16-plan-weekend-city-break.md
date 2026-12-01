@@ -2,14 +2,14 @@
 title: "How to Plan a Weekend City Break You’ll Actually Enjoy"
 slug: "plan-weekend-city-break"
 description: "Plan a realistic 48-hour city break by choosing priorities, grouping nearby experiences, and leaving room to enjoy the place."
-image: "/assets/blog/6-1440.webp"
-imageAlt: "Travel bag and map on a table overlooking a riverside city at sunset"
+image: "/assets/blog/weekend-travel-essentials-1440.webp"
+imageAlt: "A travel journal, folded map and vintage camera on a wooden table"
 author: "YouCity"
 datePublished: "2026-09-20T11:45:00-03:00"
 relatedCities: ["lisbon"]
 relatedPosts: ["plan-self-guided-city-walk", "how-to-choose-hotel-location"]
 draft: false
-imageCredit: "AI-generated editorial illustration supplied for YouCity; non-documentary."
+imageCredit: "Photo by Rachel Claire / Pexels (Pexels License). Travel-planning still life."
 ctaLabel: "Find your next city break on YouCity"
 ---
 
