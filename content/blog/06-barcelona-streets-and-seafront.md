@@ -2,15 +2,15 @@
 title: "Barcelona Before Your Trip: Streets and Seafront"
 slug: "barcelona-before-your-trip-streets-and-seafront"
 description: "Plan a Barcelona day that balances city exploring and time by the sea. Choose your priorities, check the connections and leave room for a proper break."
-image: "/assets/blog/hero-blog-cover-1440.webp"
-imageAlt: "A broad city avenue between high-rise buildings at dusk"
+image: "/assets/blog/barcelona-seafront-1440.webp"
+imageAlt: "Barcelona beach and waterfront seen across the blue sea"
 author: "Sergio Pacheco"
 datePublished: "2026-09-20T11:30:00-03:00"
 relatedCities: ["barcelona"]
 relatedPosts: []
 draft: false
 sources: ["https://www.youtube.com/watch?v=1i0V8PfrSC8"]
-imageCredit: "YouCity project cover image; a general editorial cover, not a current view of Barcelona."
+imageCredit: "Photo by Miguel Saddi Vitorino / Pexels (Pexels License)."
 ctaLabel: "Explore Barcelona on YouCity"
 ---
 

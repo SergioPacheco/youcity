@@ -2,15 +2,15 @@
 title: "A Practical Checklist for Watching Travel Videos"
 slug: "practical-checklist-for-watching-travel-videos"
 description: "Use this travel-video checklist to separate what you see from what you assume. Check context, record useful observations and turn inspiration into better questions."
-image: "/assets/blog/hero-blog-cover-1440.webp"
-imageAlt: "A broad city avenue between high-rise buildings at dusk"
+image: "/assets/blog/travel-observation-checklist-1440.webp"
+imageAlt: "Binoculars, a notepad and a framed picture on a map of Istanbul"
 author: "Sergio Pacheco"
 datePublished: "2026-09-20T12:30:00-03:00"
 relatedCities: ["london"]
 relatedPosts: []
 draft: false
 sources: ["https://github.com/SergioPacheco/youcity"]
-imageCredit: "YouCity project cover image; a general editorial cover, not a current view of London."
+imageCredit: "Photo by elif tekkaya / Pexels (Pexels License). Travel-observation illustration with a map of Istanbul, not London."
 ctaLabel: "Use the checklist with YouCity"
 ---
 

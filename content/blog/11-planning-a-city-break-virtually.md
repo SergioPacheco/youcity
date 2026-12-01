@@ -2,15 +2,15 @@
 title: "Planning a City Break with Virtual Exploration"
 slug: "planning-a-city-break-with-virtual-exploration"
 description: "Turn virtual city exploration into a realistic short break. Identify what interests you, check your available time and build a flexible plan before booking."
-image: "/assets/blog/hero-blog-cover-1440.webp"
-imageAlt: "A broad city avenue between high-rise buildings at dusk"
+image: "/assets/blog/plan-city-break-map-1440.webp"
+imageAlt: "A traveller writing a plan in a notebook laid over a world map"
 author: "Sergio Pacheco"
 datePublished: "2026-09-20T12:20:00-03:00"
 relatedCities: ["lisbon"]
 relatedPosts: []
 draft: false
 sources: ["https://github.com/SergioPacheco/youcity"]
-imageCredit: "YouCity project cover image; a general editorial cover, not a current view of Lisbon."
+imageCredit: "Photo by Lara Jameson / Pexels (Pexels License). Travel-planning illustration, not a view of Lisbon."
 ctaLabel: "Start with Lisbon on YouCity"
 ---
 

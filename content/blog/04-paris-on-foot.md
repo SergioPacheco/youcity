@@ -2,15 +2,15 @@
 title: "Paris on Foot: Choosing Areas to Explore"
 slug: "paris-on-foot-choosing-areas-to-explore"
 description: "Plan a Paris walk around the places and surroundings you enjoy. Compare route ideas, choose a main stop and leave room for discoveries along the way."
-image: "/assets/blog/hero-blog-cover-1440.webp"
-imageAlt: "A broad city avenue between high-rise buildings at dusk"
+image: "/assets/blog/paris-seine-walk-1440.webp"
+imageAlt: "Parisian buildings and street lamps beside the Seine"
 author: "Sergio Pacheco"
 datePublished: "2026-09-20T11:10:00-03:00"
 relatedCities: ["paris"]
 relatedPosts: []
 draft: false
 sources: ["https://www.youtube.com/watch?v=9hDEJK-zzUk"]
-imageCredit: "YouCity project cover image; a general editorial cover, not a current view of Paris."
+imageCredit: "Photo by Céline | / Pexels (Pexels License)."
 ctaLabel: "Explore Paris on YouCity"
 ---
 

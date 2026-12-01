@@ -1,0 +1,102 @@
+[
+  {
+    "post": "content/blog/03-london-before-you-go.md",
+    "asset": "london-westminster",
+    "photographer": "Sarah O'Shea",
+    "source": "https://www.pexels.com/photo/busy-london-street-near-westminster-abbey-28701333/",
+    "download": "https://images.pexels.com/photos/28701333/pexels-photo-28701333.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "cbc9107250cbaf48f0ac6d832d893d34c411dafc94347939de5454d2e268d48a"
+  },
+  {
+    "post": "content/blog/04-paris-on-foot.md",
+    "asset": "paris-seine-walk",
+    "photographer": "Céline |",
+    "source": "https://www.pexels.com/photo/buildings-by-seine-in-paris-13766593/",
+    "download": "https://images.pexels.com/photos/13766593/pexels-photo-13766593.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "6835f5c4fe9833409c827b389518ce529229f2b74e683825ca538e0377c71ed8"
+  },
+  {
+    "post": "content/blog/05-tokyo-street-videos.md",
+    "asset": "tokyo-street-life",
+    "photographer": "Huu Huynh",
+    "source": "https://www.pexels.com/photo/people-walking-on-street-in-tokyo-22882158/",
+    "download": "https://images.pexels.com/photos/22882158/pexels-photo-22882158.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "62c02cf18afd95ad76b75305cbe43235c59dcffe1aeb5da115a8735715ba6e29"
+  },
+  {
+    "post": "content/blog/06-barcelona-streets-and-seafront.md",
+    "asset": "barcelona-seafront",
+    "photographer": "Miguel Saddi Vitorino",
+    "source": "https://www.pexels.com/photo/sea-shore-in-town-with-beach-18957003/",
+    "download": "https://images.pexels.com/photos/18957003/pexels-photo-18957003.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "3a530d512d263e4042be1901d971970b3cb62459006f7977e52239ee978c2c90"
+  },
+  {
+    "post": "content/blog/07-lisbon-virtual-walks.md",
+    "asset": "lisbon-tram-street",
+    "photographer": "Michiel Meurs",
+    "source": "https://www.pexels.com/photo/vintage-tram-on-street-in-lisbon-18908575/",
+    "download": "https://images.pexels.com/photos/18908575/pexels-photo-18908575.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "54fdca8f476765b552433bda96eddc11b0151fabe3a8ff42b38187dbeb72a75f"
+  },
+  {
+    "post": "content/blog/08-choosing-a-beach-destination.md",
+    "asset": "beach-promenade",
+    "photographer": "Frederico Erthal",
+    "source": "https://www.pexels.com/photo/beachfront-promenade-in-coastal-town-setting-30384518/",
+    "download": "https://images.pexels.com/photos/30384518/pexels-photo-30384518.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "936abeb1cf3030744c9397fafc7822b71824fc00a05a000fa0d2c20bb916082c"
+  },
+  {
+    "post": "content/blog/09-street-walks-or-drone-views.md",
+    "asset": "city-aerial-perspective",
+    "photographer": "Jean Pierre de Rosnay",
+    "source": "https://www.pexels.com/photo/an-aerial-shot-of-a-city-in-paris-france-in-grayscale-photography-5466891/",
+    "download": "https://images.pexels.com/photos/5466891/pexels-photo-5466891.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "d42ba9650c56be0f16f3c5c64d4b43fe62f9ee38bbe2fd60a882e54730d09528"
+  },
+  {
+    "post": "content/blog/10-comparing-destinations-with-youcity.md",
+    "asset": "compare-destinations-map",
+    "photographer": "Lara Jameson",
+    "source": "https://www.pexels.com/photo/close-up-of-a-map-and-multicoloured-pins-8828425/",
+    "download": "https://images.pexels.com/photos/8828425/pexels-photo-8828425.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "de40c4d1c2da885f573d86be51fcb3f352985c44e4c0adcb694fdfb3e83f24fd"
+  },
+  {
+    "post": "content/blog/11-planning-a-city-break-virtually.md",
+    "asset": "plan-city-break-map",
+    "photographer": "Lara Jameson",
+    "source": "https://www.pexels.com/photo/person-writing-on-a-notebook-place-on-a-world-map-8828672/",
+    "download": "https://images.pexels.com/photos/8828672/pexels-photo-8828672.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "5810d51ca5535ed91fc2c34bb21b1afb15a42a7eecdf206c87d1665dc04ea2c1"
+  },
+  {
+    "post": "content/blog/12-travel-video-checklist.md",
+    "asset": "travel-observation-checklist",
+    "photographer": "elif tekkaya",
+    "source": "https://www.pexels.com/photo/top-view-of-binoculars-and-notepad-4314615/",
+    "download": "https://images.pexels.com/photos/4314615/pexels-photo-4314615.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "checked": "2026-12-01",
+    "downloadSha256": "74afa3e2a65f6f28d1936415bb93eaf2057aeac24218b40ec043f47737fd9d80"
+  }
+]

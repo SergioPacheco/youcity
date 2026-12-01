@@ -2,7 +2,7 @@
 title: "Lisbon or Porto? Find Your Kind of City Break"
 slug: "lisbon-or-porto"
 description: "Compare the shape of a short Portugal city break and choose between Lisbon and Porto based on the trip you want."
-image: "/assets/blog/4-1440.webp"
+image: "/assets/blog/3-1440.webp"
 imageAlt: "Split illustration of Lisbon and Porto streets, waterfronts, and bridges"
 author: "YouCity"
 datePublished: "2026-09-20T11:15:00-03:00"
