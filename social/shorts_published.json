@@ -1528,5 +1528,20 @@
     },
     "url": "https://youcity.app/city/abu-dhabi?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=abu-dhabi",
     "clip_id": "abu-dhabi-01"
+  },
+  {
+    "city_slug": "belo-horizonte",
+    "city_name": "Belo Horizonte",
+    "country": "Brazil",
+    "video_path": "out/shorts/2026-12-02/belo-horizonte-01.mp4",
+    "video_size_mb": 2.74,
+    "radio_name": "Web Radio Expresso Music",
+    "published_at": "2026-12-02T16:35:39.513117+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2293688311192736"
+    },
+    "url": "https://youcity.app/city/belo-horizonte?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=belo-horizonte",
+    "clip_id": "belo-horizonte-01"
   }
 ]
