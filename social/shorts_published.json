@@ -1513,5 +1513,20 @@
     },
     "url": "https://youcity.app/city/stuttgart?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=stuttgart",
     "clip_id": "stuttgart-01"
+  },
+  {
+    "city_slug": "abu-dhabi",
+    "city_name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "video_path": "out/shorts/2026-12-02/abu-dhabi-01.mp4",
+    "video_size_mb": 1.75,
+    "radio_name": "إذاعة الشارقة",
+    "published_at": "2026-12-02T13:01:53.896246+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1083756264688063"
+    },
+    "url": "https://youcity.app/city/abu-dhabi?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=abu-dhabi",
+    "clip_id": "abu-dhabi-01"
   }
 ]
