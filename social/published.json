@@ -1755,5 +1755,26 @@
       "autor": "Gobierno CDMX",
       "licenca": "CC0"
     }
+  },
+  {
+    "city_slug": "new-york-city",
+    "scope": "WORLD",
+    "template": "claro",
+    "cidade": "NEW YORK CITY",
+    "pais": "UNITED STATES",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "1299778099896041_122123584455493232",
+    "scheduled_for": "2026-12-02 12:30",
+    "published_at": "2026-12-02T15:44:18.620987+00:00",
+    "timezone": "America/Sao_Paulo",
+    "status": "published",
+    "error": "",
+    "url": "https://youcity.app/city/new-york-city?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=new-york-city",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Dllu",
+      "licenca": "CC BY-SA 4.0"
+    }
   }
 ]
