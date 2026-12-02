@@ -1734,5 +1734,26 @@
       "autor": "Der Berzerker from Washington, DC, USA",
       "licenca": "CC BY-SA 2.0"
     }
+  },
+  {
+    "city_slug": "mexico-city",
+    "scope": "WORLD",
+    "template": "premium",
+    "cidade": "MEXICO CITY",
+    "pais": "MEXICO",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "1299778099896041_122123562645493232",
+    "scheduled_for": "2026-12-02 09:30",
+    "published_at": "2026-12-02T12:35:04.970862+00:00",
+    "timezone": "America/Sao_Paulo",
+    "status": "published",
+    "error": "",
+    "url": "https://youcity.app/city/mexico-city?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=mexico-city",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Gobierno CDMX",
+      "licenca": "CC0"
+    }
   }
 ]
