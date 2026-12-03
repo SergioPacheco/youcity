@@ -1543,5 +1543,20 @@
     },
     "url": "https://youcity.app/city/belo-horizonte?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=belo-horizonte",
     "clip_id": "belo-horizonte-01"
+  },
+  {
+    "city_slug": "miami",
+    "city_name": "Miami",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-03/miami-01.mp4",
+    "video_size_mb": 2.35,
+    "radio_name": "NPR News",
+    "published_at": "2026-12-03T17:08:53.848789+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2347876279320103"
+    },
+    "url": "https://youcity.app/city/miami?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=miami",
+    "clip_id": "miami-01"
   }
 ]
