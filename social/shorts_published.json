@@ -1558,5 +1558,20 @@
     },
     "url": "https://youcity.app/city/miami?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=miami",
     "clip_id": "miami-01"
+  },
+  {
+    "city_slug": "maupiti",
+    "city_name": "Maupiti",
+    "country": "French Polynesia",
+    "video_path": "out/shorts/2026-12-03/maupiti-01.mp4",
+    "video_size_mb": 2.3,
+    "radio_name": "Radio 1 Tahiti",
+    "published_at": "2026-12-03T20:52:51.524911+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2600502953696731"
+    },
+    "url": "https://youcity.app/city/maupiti?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=maupiti",
+    "clip_id": "maupiti-01"
   }
 ]
