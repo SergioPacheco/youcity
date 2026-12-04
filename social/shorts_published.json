@@ -1588,5 +1588,20 @@
     },
     "url": "https://youcity.app/city/budapest?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=budapest",
     "clip_id": "budapest-01"
+  },
+  {
+    "city_slug": "austin",
+    "city_name": "Austin",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-04/austin-01.mp4",
+    "video_size_mb": 2.48,
+    "radio_name": "KOOP HD2",
+    "published_at": "2026-12-04T22:25:39.981639+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1136745325848949"
+    },
+    "url": "https://youcity.app/city/austin?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=austin",
+    "clip_id": "austin-01"
   }
 ]
