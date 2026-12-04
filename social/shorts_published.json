@@ -1573,5 +1573,20 @@
     },
     "url": "https://youcity.app/city/maupiti?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=maupiti",
     "clip_id": "maupiti-01"
+  },
+  {
+    "city_slug": "budapest",
+    "city_name": "Budapest",
+    "country": "Hungary",
+    "video_path": "out/shorts/2026-12-04/budapest-01.mp4",
+    "video_size_mb": 2.66,
+    "radio_name": "Manna FM 98.6",
+    "published_at": "2026-12-04T10:31:41.831972+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1894537365069741"
+    },
+    "url": "https://youcity.app/city/budapest?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=budapest",
+    "clip_id": "budapest-01"
   }
 ]
