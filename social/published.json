@@ -1797,5 +1797,26 @@
       "autor": "N509FZ",
       "licenca": "CC BY 4.0"
     }
+  },
+  {
+    "city_slug": "melbourne",
+    "scope": "WORLD",
+    "template": "spotlight",
+    "cidade": "MELBOURNE",
+    "pais": "AUSTRALIA",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "1299778099896041_122124204363493232",
+    "scheduled_for": "2026-12-05 20:00",
+    "published_at": "2026-12-05T23:23:39.812556+00:00",
+    "timezone": "America/Sao_Paulo",
+    "status": "published",
+    "error": "",
+    "url": "https://youcity.app/city/melbourne?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=melbourne",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Melbpal",
+      "licenca": "CC BY-SA 4.0"
+    }
   }
 ]
