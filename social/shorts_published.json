@@ -1618,5 +1618,20 @@
     },
     "url": "https://youcity.app/city/cape-town?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=cape-town",
     "clip_id": "cape-town-01"
+  },
+  {
+    "city_slug": "barcelona",
+    "city_name": "Barcelona",
+    "country": "Spain",
+    "video_path": "out/shorts/2026-12-05/barcelona-01.mp4",
+    "video_size_mb": 2.48,
+    "radio_name": "LOS40 Classic",
+    "published_at": "2026-12-05T22:15:02.614523+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1618630566684496"
+    },
+    "url": "https://youcity.app/city/barcelona?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=barcelona",
+    "clip_id": "barcelona-01"
   }
 ]
