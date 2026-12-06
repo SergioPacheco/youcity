@@ -1633,5 +1633,20 @@
     },
     "url": "https://youcity.app/city/barcelona?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=barcelona",
     "clip_id": "barcelona-01"
+  },
+  {
+    "city_slug": "fort-myers",
+    "city_name": "Fort Myers",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-06/fort-myers-01.mp4",
+    "video_size_mb": 2.1,
+    "radio_name": "WJIS The JOY FM",
+    "published_at": "2026-12-06T02:04:35.398572+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "4502147013370854"
+    },
+    "url": "https://youcity.app/city/fort-myers?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=fort-myers",
+    "clip_id": "fort-myers-01"
   }
 ]
