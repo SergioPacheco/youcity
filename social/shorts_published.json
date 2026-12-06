@@ -1648,5 +1648,20 @@
     },
     "url": "https://youcity.app/city/fort-myers?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=fort-myers",
     "clip_id": "fort-myers-01"
+  },
+  {
+    "city_slug": "tampa",
+    "city_name": "Tampa",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-06/tampa-01.mp4",
+    "video_size_mb": 2.41,
+    "radio_name": "WJIS The JOY FM",
+    "published_at": "2026-12-06T22:19:22.820231+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2185239852360158"
+    },
+    "url": "https://youcity.app/city/tampa?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=tampa",
+    "clip_id": "tampa-01"
   }
 ]
