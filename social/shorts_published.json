@@ -1663,5 +1663,20 @@
     },
     "url": "https://youcity.app/city/tampa?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=tampa",
     "clip_id": "tampa-01"
+  },
+  {
+    "city_slug": "antalya",
+    "city_name": "Antalya",
+    "country": "Türkiye",
+    "video_path": "out/shorts/2026-12-07/antalya-01.mp4",
+    "video_size_mb": 1.74,
+    "radio_name": "Joy Türk",
+    "published_at": "2026-12-07T02:16:43.566025+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1874387690571062"
+    },
+    "url": "https://youcity.app/city/antalya?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=antalya",
+    "clip_id": "antalya-01"
   }
 ]
