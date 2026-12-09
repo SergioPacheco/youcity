@@ -1708,5 +1708,20 @@
     },
     "url": "https://youcity.app/city/san-francisco?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=san-francisco",
     "clip_id": "san-francisco-01"
+  },
+  {
+    "city_slug": "delhi",
+    "city_name": "Delhi",
+    "country": "India",
+    "video_path": "out/shorts/2026-12-09/delhi-01.mp4",
+    "video_size_mb": 2.19,
+    "radio_name": "Hits Of Bollywood",
+    "published_at": "2026-12-09T01:14:40.910789+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1796982108062165"
+    },
+    "url": "https://youcity.app/city/delhi?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=delhi",
+    "clip_id": "delhi-01"
   }
 ]
