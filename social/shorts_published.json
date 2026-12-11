@@ -1783,5 +1783,20 @@
     },
     "url": "https://youcity.app/city/milan?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=milan",
     "clip_id": "milan-01"
+  },
+  {
+    "city_slug": "anchorage",
+    "city_name": "Anchorage",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-11/anchorage-01.mp4",
+    "video_size_mb": 1.73,
+    "radio_name": "NPR News",
+    "published_at": "2026-12-11T10:48:04.089165+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1578201384151135"
+    },
+    "url": "https://youcity.app/city/anchorage?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=anchorage",
+    "clip_id": "anchorage-01"
   }
 ]
