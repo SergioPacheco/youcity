@@ -1813,5 +1813,20 @@
     },
     "url": "https://youcity.app/city/sao-paulo?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=sao-paulo",
     "clip_id": "sao-paulo-01"
+  },
+  {
+    "city_slug": "johannesburg",
+    "city_name": "Johannesburg",
+    "country": "South Africa",
+    "video_path": "out/shorts/2026-12-12/johannesburg-01.mp4",
+    "video_size_mb": 3.23,
+    "radio_name": "Kaya FM 95.9",
+    "published_at": "2026-12-12T10:54:07.455407+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1666875574506330"
+    },
+    "url": "https://youcity.app/city/johannesburg?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=johannesburg",
+    "clip_id": "johannesburg-01"
   }
 ]
