@@ -1798,5 +1798,20 @@
     },
     "url": "https://youcity.app/city/anchorage?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=anchorage",
     "clip_id": "anchorage-01"
+  },
+  {
+    "city_slug": "sao-paulo",
+    "city_name": "São Paulo",
+    "country": "Brazil",
+    "video_path": "out/shorts/2026-12-12/sao-paulo-01.mp4",
+    "video_size_mb": 2.88,
+    "radio_name": "Rádio Antena 1",
+    "published_at": "2026-12-12T07:33:39.398229+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1709556053889340"
+    },
+    "url": "https://youcity.app/city/sao-paulo?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=sao-paulo",
+    "clip_id": "sao-paulo-01"
   }
 ]
