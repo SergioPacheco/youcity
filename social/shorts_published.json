@@ -1828,5 +1828,20 @@
     },
     "url": "https://youcity.app/city/johannesburg?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=johannesburg",
     "clip_id": "johannesburg-01"
+  },
+  {
+    "city_slug": "singapore",
+    "city_name": "Singapore",
+    "country": "Singapore",
+    "video_path": "out/shorts/2026-12-13/singapore-01.mp4",
+    "video_size_mb": 1.79,
+    "radio_name": "Ria 89.7 FM",
+    "published_at": "2026-12-13T05:54:04.283055+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1872871877173072"
+    },
+    "url": "https://youcity.app/city/singapore?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=singapore",
+    "clip_id": "singapore-01"
   }
 ]
