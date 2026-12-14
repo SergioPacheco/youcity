@@ -1858,5 +1858,20 @@
     },
     "url": "https://youcity.app/city/vienna?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=vienna",
     "clip_id": "vienna-01"
+  },
+  {
+    "city_slug": "baltimore",
+    "city_name": "Baltimore",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-14/baltimore-01.mp4",
+    "video_size_mb": 2.07,
+    "radio_name": "WNAV",
+    "published_at": "2026-12-14T05:33:39.722658+00:00",
+    "status": "error",
+    "platforms": {
+      "facebook_error": "Facebook request failed (ReadTimeout)"
+    },
+    "url": "https://youcity.app/city/baltimore?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=baltimore",
+    "clip_id": "baltimore-01"
   }
 ]
