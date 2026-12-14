@@ -1873,5 +1873,20 @@
     },
     "url": "https://youcity.app/city/baltimore?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=baltimore",
     "clip_id": "baltimore-01"
+  },
+  {
+    "city_slug": "cook-islands",
+    "city_name": "Cook Islands",
+    "country": "Cook Islands",
+    "video_path": "out/shorts/2026-12-14/cook-islands-01.mp4",
+    "video_size_mb": 2.15,
+    "radio_name": "Life FM Cook Islands",
+    "published_at": "2026-12-14T09:22:03.430431+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2692923854468912"
+    },
+    "url": "https://youcity.app/city/cook-islands?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=cook-islands",
+    "clip_id": "cook-islands-01"
   }
 ]
