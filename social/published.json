@@ -1881,5 +1881,22 @@
       "autor": "M McBey",
       "licenca": "CC BY 2.0"
     }
+  },
+  {
+    "city_slug": "chennai",
+    "scope": "WORLD",
+    "template": "claro",
+    "cidade": "CHENNAI",
+    "pais": "INDIA",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "1299778099896041_122125813815493232",
+    "scheduled_for": "2026-12-15 12:30",
+    "published_at": "2026-12-15T16:06:26.327535+00:00",
+    "timezone": "America/Sao_Paulo",
+    "status": "published",
+    "error": "",
+    "url": "https://youcity.app/city/chennai?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=chennai",
+    "foto": null
   }
 ]
