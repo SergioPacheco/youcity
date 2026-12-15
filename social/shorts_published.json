@@ -1888,5 +1888,20 @@
     },
     "url": "https://youcity.app/city/cook-islands?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=cook-islands",
     "clip_id": "cook-islands-01"
+  },
+  {
+    "city_slug": "baltimore",
+    "city_name": "Baltimore",
+    "country": "United States",
+    "video_path": "out/shorts/2026-12-15/baltimore-01.mp4",
+    "video_size_mb": 2.07,
+    "radio_name": "WNAV",
+    "published_at": "2026-12-15T11:56:23.892430+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2261662754730772"
+    },
+    "url": "https://youcity.app/city/baltimore?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=baltimore",
+    "clip_id": "baltimore-01"
   }
 ]
