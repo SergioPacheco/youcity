@@ -1903,5 +1903,20 @@
     },
     "url": "https://youcity.app/city/baltimore?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=baltimore",
     "clip_id": "baltimore-01"
+  },
+  {
+    "city_slug": "tel-aviv",
+    "city_name": "Tel Aviv",
+    "country": "Israel",
+    "video_path": "out/shorts/2026-12-15/tel-aviv-01.mp4",
+    "video_size_mb": 3.82,
+    "radio_name": "רדיו לב המדינה 91.0",
+    "published_at": "2026-12-15T15:16:59.572140+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1558625756075814"
+    },
+    "url": "https://youcity.app/city/tel-aviv?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=tel-aviv",
+    "clip_id": "tel-aviv-01"
   }
 ]
