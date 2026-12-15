@@ -1860,5 +1860,26 @@
       "autor": "Orjanarvola",
       "licenca": "CC BY-SA 4.0"
     }
+  },
+  {
+    "city_slug": "barcelona",
+    "scope": "WORLD",
+    "template": "claro",
+    "cidade": "BARCELONA",
+    "pais": "SPAIN",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "",
+    "scheduled_for": "2026-12-15 12:30",
+    "published_at": "",
+    "timezone": "America/Sao_Paulo",
+    "status": "skipped",
+    "error": "already on the page in the last days",
+    "url": "https://youcity.app/city/barcelona?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=barcelona",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "M McBey",
+      "licenca": "CC BY 2.0"
+    }
   }
 ]
