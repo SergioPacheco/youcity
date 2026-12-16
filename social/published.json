@@ -1898,5 +1898,26 @@
     "error": "",
     "url": "https://youcity.app/city/chennai?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=chennai",
     "foto": null
+  },
+  {
+    "city_slug": "amsterdam",
+    "scope": "WORLD",
+    "template": "spotlight",
+    "cidade": "AMSTERDAM",
+    "pais": "NETHERLANDS",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "",
+    "scheduled_for": "2026-12-16 20:00",
+    "published_at": "",
+    "timezone": "America/Sao_Paulo",
+    "status": "skipped",
+    "error": "already on the page in the last days",
+    "url": "https://youcity.app/city/amsterdam?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=amsterdam",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Andrés Barrios",
+      "licenca": "CC BY-SA 4.0"
+    }
   }
 ]
