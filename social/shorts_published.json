@@ -1933,5 +1933,20 @@
     },
     "url": "https://youcity.app/city/philadelphia?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=philadelphia",
     "clip_id": "philadelphia-01"
+  },
+  {
+    "city_slug": "mumbai",
+    "city_name": "Mumbai",
+    "country": "India",
+    "video_path": "out/shorts/2026-12-16/mumbai-01.mp4",
+    "video_size_mb": 1.67,
+    "radio_name": "Hits Of Bollywood",
+    "published_at": "2026-12-16T09:26:49.405378+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "1500490275521262"
+    },
+    "url": "https://youcity.app/city/mumbai?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=mumbai",
+    "clip_id": "mumbai-01"
   }
 ]
