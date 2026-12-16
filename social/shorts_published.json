@@ -1948,5 +1948,20 @@
     },
     "url": "https://youcity.app/city/mumbai?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=mumbai",
     "clip_id": "mumbai-01"
+  },
+  {
+    "city_slug": "nusa-penida",
+    "city_name": "Nusa Penida",
+    "country": "Indonesia",
+    "video_path": "out/shorts/2026-12-16/nusa-penida-01.mp4",
+    "video_size_mb": 2.0,
+    "radio_name": "Beat Radio Bali",
+    "published_at": "2026-12-16T22:34:19.552179+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "3166471520369645"
+    },
+    "url": "https://youcity.app/city/nusa-penida?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=nusa-penida",
+    "clip_id": "nusa-penida-01"
   }
 ]
