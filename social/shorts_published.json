@@ -1963,5 +1963,20 @@
     },
     "url": "https://youcity.app/city/nusa-penida?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=nusa-penida",
     "clip_id": "nusa-penida-01"
+  },
+  {
+    "city_slug": "bangalore",
+    "city_name": "Bangalore",
+    "country": "India",
+    "video_path": "out/shorts/2026-12-17/bangalore-01.mp4",
+    "video_size_mb": 2.06,
+    "radio_name": "OYE INDIA RADIO",
+    "published_at": "2026-12-17T01:43:06.088603+00:00",
+    "status": "published",
+    "platforms": {
+      "facebook": "2240075486859545"
+    },
+    "url": "https://youcity.app/city/bangalore?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=bangalore",
+    "clip_id": "bangalore-01"
   }
 ]
