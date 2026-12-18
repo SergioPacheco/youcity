@@ -4051,17 +4051,6 @@
           }
         },
         {
-          "id": "x0cM4RLncDU",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "Fjz-GlSO64c",
           "start": 0,
           "aspectRatio": "16:9",
@@ -5586,28 +5575,6 @@
           }
         },
         {
-          "id": "e9V3lU83Ky8",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "xN7w4zfSI08",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "fEStyt6diM0",
           "start": 0,
           "aspectRatio": "16:9",
@@ -6046,17 +6013,6 @@
         },
         {
           "id": "T67GcY6rZ1o",
-          "start": 40,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "fhg1qE_My4g",
           "start": 40,
           "aspectRatio": "16:9",
           "youtubeMeta": {
@@ -8046,17 +8002,6 @@
           }
         },
         {
-          "id": "0_SAtTIgcws",
-          "start": 10,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "JXe-1dIlCw4",
           "start": 22,
           "aspectRatio": "16:9",
@@ -8950,17 +8895,6 @@
           }
         },
         {
-          "id": "4d3M3tiBo3w",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "SI6NoxfyMEg",
           "start": 0,
           "aspectRatio": "16:9",
@@ -8970,43 +8904,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "DTnUhBJ-N9s",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "muUk9wIV6is",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "UuQPuU-mnUA",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "6NRfXQFREk4",
-          "start": 0
         },
         {
           "id": "iq8UIr1TU08",
@@ -9020,52 +8917,8 @@
           }
         },
         {
-          "id": "Qjr05TM83Jo",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "IiXbCOUs3ek",
-          "start": 10,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "V5l3rFKBoVI",
-          "start": 13,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "RCbPcBa64L0",
           "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "T5ht-7ZjJVk",
-          "start": 10,
           "aspectRatio": "16:9",
           "youtubeMeta": {
             "embedWidth": 1280,
@@ -10331,17 +10184,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "my6pSMxNiT0",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "drone": [],
@@ -10681,18 +10523,6 @@
           "id": "TUhDzKgdrGU",
           "start": 0,
           "confidence": "A",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "qUBTjukvoUI",
-          "start": 0,
-          "confidence": "B",
           "aspectRatio": "16:9",
           "youtubeMeta": {
             "embedWidth": 1280,
@@ -11883,8 +11713,9 @@
       ],
       "bike": [
         {
-          "id": "Omb_hQmU8GI",
-          "start": 90
+          "id": "qGKwCvEwaEs",
+          "start": 0,
+          "aspectRatio": "16:9"
         }
       ],
       "walk": [
@@ -12771,10 +12602,6 @@
           }
         },
         {
-          "id": "Xb_EavmjlXw",
-          "start": 120
-        },
-        {
           "id": "xZ3e7CBQFrU",
           "start": 10,
           "aspectRatio": "16:9",
@@ -12857,17 +12684,6 @@
     "videos": {
       "drive": [
         {
-          "id": "25EgbhdVESE",
-          "start": 40,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "S-KdqA_6DII",
           "start": 40,
           "aspectRatio": "16:9",
@@ -12931,9 +12747,9 @@
       ],
       "beach_walk": [
         {
-          "id": "yxhxFEHMXOs",
+          "id": "nKuvFUcqf7o",
           "start": 0,
-          "title": "Hermosa Beach — Los Angeles"
+          "aspectRatio": "16:9"
         }
       ]
     },
@@ -14301,17 +14117,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "zXGTI-laJtY",
-          "start": 40,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "bike": [
@@ -14552,17 +14357,6 @@
           }
         },
         {
-          "id": "h7euGw9Z09U",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "FBzlvce4_EU",
           "start": 5,
           "aspectRatio": "16:9",
@@ -14585,17 +14379,6 @@
           }
         },
         {
-          "id": "5pKbUJ9gMbM",
-          "start": 10,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "k7V3aerwT0k",
           "start": 60,
           "aspectRatio": "16:9",
@@ -14607,29 +14390,7 @@
           }
         },
         {
-          "id": "tlExVfv6l-Y",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "dq12newoPY4",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "RZWiPiUuz0M",
           "start": 0,
           "aspectRatio": "16:9",
           "youtubeMeta": {
@@ -15688,18 +15449,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "Y280f0K75p8",
-          "start": 0,
-          "confidence": "A",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "beach_walk": []
@@ -15905,10 +15654,6 @@
       ],
       "bike": [],
       "walk": [
-        {
-          "id": "7O_1zCQ7fww",
-          "start": 0
-        },
         {
           "id": "ylk6rQOKm7M",
           "start": 0,
@@ -17808,17 +17553,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "eCXlcUCgJrs",
-          "start": 30,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "drone": [
@@ -17837,28 +17571,14 @@
       ],
       "beach_walk": [
         {
-          "id": "mqX62ozW3m4",
+          "id": "JnSubVZMiig",
           "start": 0,
-          "title": "Copacabana — Rio de Janeiro",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         },
         {
-          "id": "WDkyHv2JSKE",
+          "id": "TfvheIZa5yg",
           "start": 0,
-          "title": "Leblon Beach — Rio de Janeiro",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ]
     },
@@ -18262,17 +17982,6 @@
       "drive": [
         {
           "id": "GtIk6fXm1GE",
-          "start": 90,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "xcyuRxiGcRM",
           "start": 90,
           "aspectRatio": "16:9",
           "youtubeMeta": {
@@ -19311,17 +19020,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "d_Qm7rLGIH0",
-          "start": 40,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "bike": [
@@ -19512,17 +19210,6 @@
         {
           "id": "-OPGJ6BiuHQ",
           "start": 48,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "QlX0q9sRMGI",
-          "start": 20,
           "aspectRatio": "16:9",
           "youtubeMeta": {
             "embedWidth": 1280,
@@ -20147,17 +19834,6 @@
     "videos": {
       "drive": [
         {
-          "id": "fRbskHFS9-0",
-          "start": 90,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "tALwbe9X-7M",
           "start": 90,
           "aspectRatio": "16:9",
@@ -20302,17 +19978,6 @@
         {
           "id": "Ln194SF0DUE",
           "start": 45,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "DLZv4AfsvTk",
-          "start": 10,
           "aspectRatio": "16:9",
           "youtubeMeta": {
             "embedWidth": 1280,
@@ -20763,10 +20428,6 @@
           }
         },
         {
-          "id": "DC2rGwyT7D0",
-          "start": 0
-        },
-        {
           "id": "u-oOgp-avt8",
           "start": 0,
           "aspectRatio": "16:9",
@@ -20798,10 +20459,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "UjYxv6iVonM",
-          "start": 0
         },
         {
           "id": "o8dPf_jTpzk",
@@ -21323,28 +20980,6 @@
           }
         },
         {
-          "id": "ZZIgSNZce0g",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "PS5Ibnjt058",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "axRNZUvWwGQ",
           "start": 0,
           "aspectRatio": "16:9",
@@ -21683,17 +21318,6 @@
       "drive": [
         {
           "id": "dIHYeTVklu4",
-          "start": 90,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "xRsUiPXFzX0",
           "start": 90,
           "aspectRatio": "16:9",
           "youtubeMeta": {
@@ -22875,17 +22499,6 @@
       "bike": [],
       "walk": [
         {
-          "id": "X1unB-eKnB4",
-          "start": 0,
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
           "id": "thvjqM6ksHI",
           "start": 0,
           "aspectRatio": "16:9",
@@ -22959,16 +22572,9 @@
       "drone": [],
       "beach_walk": [
         {
-          "id": "uJYS5LqX9Vw",
+          "id": "akXmfspdrFc",
           "start": 0,
-          "title": "Burriana Beach — Nerja, Spain",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ]
     },
@@ -23336,16 +22942,9 @@
       "bike": [],
       "walk": [
         {
-          "id": "oK2967-MN4I",
+          "id": "QtMdeYXhTCo",
           "start": 0,
-          "title": "St. Pete Beach — Florida 4K Walking Tour",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "drone": [],
@@ -23470,16 +23069,9 @@
     "videos": {
       "drive": [
         {
-          "id": "gAqKmqYlwv8",
+          "id": "xyTKyfrdPeM",
           "start": 0,
-          "title": "Malibu to Santa Monica — Pacific Coast Highway 4K Drive",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "bike": [],
@@ -23499,16 +23091,9 @@
       ],
       "drone": [
         {
-          "id": "bdliFtQ-wrM",
+          "id": "Bed87UXGhzY",
           "start": 0,
-          "confidence": "A",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": [
@@ -24298,18 +23883,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "QpKakorT55A",
-          "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "beach_walk": []
@@ -24446,18 +24019,6 @@
           "id": "Fmw-F4r5sc8",
           "start": 0,
           "title": "Bora Bora, French Polynesia — by drone 4K",
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
-        },
-        {
-          "id": "dQYIMiqWZjI",
-          "start": 0,
           "confidence": "B",
           "aspectRatio": "16:9",
           "youtubeMeta": {
@@ -24661,18 +24222,6 @@
             "definition": "hd",
             "dimension": "2d"
           }
-        },
-        {
-          "id": "XUdedFpy9Xg",
-          "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
         }
       ],
       "beach_walk": []
@@ -24705,16 +24254,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "mEGPzZ7PLZQ",
+          "id": "khkBtdtIcoE",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24743,16 +24285,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "XRFZCvNASAs",
+          "id": "PEmKG_ZBNlc",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24777,16 +24312,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "lraHevapN6Y",
+          "id": "zTrlr-vOzsc",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24811,16 +24339,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "7vyl8dYAtAo",
+          "id": "IuAzuW5hv2Y",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24845,16 +24366,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "x4M_1257o4A",
+          "id": "NXZxEeTo8fE",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24883,16 +24397,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "fprcVZ9Tafg",
+          "id": "L9H3g-3zpmI",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24921,16 +24428,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "HI-qyWXmPe8",
+          "id": "gxx6Rf4DpW8",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24959,16 +24459,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "YhxMzodLaaw",
+          "id": "H7w96p-qKUU",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -24997,16 +24490,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "JpYQa8o-vaI",
+          "id": "Bakpf-dqMz8",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -25031,16 +24517,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "8Pa6dcG7UEc",
+          "id": "OTLTdxleNV4",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
@@ -25065,16 +24544,9 @@
       "walk": [],
       "drone": [
         {
-          "id": "zggpwftlesE",
+          "id": "oPTOltHI0IM",
           "start": 0,
-          "confidence": "B",
-          "aspectRatio": "16:9",
-          "youtubeMeta": {
-            "embedWidth": 1280,
-            "embedHeight": 720,
-            "definition": "hd",
-            "dimension": "2d"
-          }
+          "aspectRatio": "16:9"
         }
       ],
       "beach_walk": []
