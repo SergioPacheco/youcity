@@ -1940,5 +1940,26 @@
       "autor": "Jiuguang Wang",
       "licenca": "CC BY-SA 3.0"
     }
+  },
+  {
+    "city_slug": "taipei",
+    "scope": "WORLD",
+    "template": "premium",
+    "cidade": "TAIPEI",
+    "pais": "TAIWAN",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "",
+    "scheduled_for": "2026-12-18 16:30",
+    "published_at": "",
+    "timezone": "America/Sao_Paulo",
+    "status": "skipped",
+    "error": "already on the page in the last days",
+    "url": "https://youcity.app/city/taipei?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=taipei",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "毛貓大少爺",
+      "licenca": "CC BY-SA 2.0"
+    }
   }
 ]
