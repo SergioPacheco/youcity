@@ -2045,5 +2045,26 @@
       "autor": "Kasa Fue derivative work: Georgfotoart",
       "licenca": "CC BY-SA 4.0"
     }
+  },
+  {
+    "city_slug": "dubai",
+    "scope": "WORLD",
+    "template": "claro",
+    "cidade": "DUBAI",
+    "pais": "UNITED ARAB EMIRATES",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "",
+    "scheduled_for": "2026-12-24 16:30",
+    "published_at": "",
+    "timezone": "America/Sao_Paulo",
+    "status": "skipped",
+    "error": "already on the page in the last days",
+    "url": "https://youcity.app/city/dubai?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=dubai",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Francisco Anzola",
+      "licenca": "CC-BY-2.0"
+    }
   }
 ]
