@@ -2087,5 +2087,26 @@
       "autor": "Rutiknatekar",
       "licenca": "CC BY-SA 4.0"
     }
+  },
+  {
+    "city_slug": "jaipur",
+    "scope": "WORLD",
+    "template": "claro",
+    "cidade": "JAIPUR",
+    "pais": "INDIA",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "1299778099896041_122127358257493232",
+    "scheduled_for": "2026-12-25 16:30",
+    "published_at": "2026-12-25T20:00:02.821923+00:00",
+    "timezone": "America/Sao_Paulo",
+    "status": "published",
+    "error": "",
+    "url": "https://youcity.app/city/jaipur?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=jaipur",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Chainwit.",
+      "licenca": "CC BY-SA 4.0"
+    }
   }
 ]
