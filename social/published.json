@@ -2255,5 +2255,26 @@
       "autor": "Marina Campos Vinhal",
       "licenca": "CC BY 2.0"
     }
+  },
+  {
+    "city_slug": "cape-town",
+    "scope": "WORLD",
+    "template": "premium",
+    "cidade": "CAPE TOWN",
+    "pais": "SOUTH AFRICA",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "",
+    "scheduled_for": "2026-12-30 16:30",
+    "published_at": "",
+    "timezone": "America/Sao_Paulo",
+    "status": "skipped",
+    "error": "already on the page in the last days",
+    "url": "https://youcity.app/city/cape-town?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=cape-town",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Der Berzerker from Washington, DC, USA",
+      "licenca": "CC BY-SA 2.0"
+    }
   }
 ]
