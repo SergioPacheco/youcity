@@ -2276,5 +2276,26 @@
       "autor": "Der Berzerker from Washington, DC, USA",
       "licenca": "CC BY-SA 2.0"
     }
+  },
+  {
+    "city_slug": "paris",
+    "scope": "WORLD",
+    "template": "premium",
+    "cidade": "PARIS",
+    "pais": "FRANCE",
+    "modos": "drive+bike+walk+drone",
+    "page_id": "1299778099896041",
+    "post_id": "1299778099896041_122128268199493232",
+    "scheduled_for": "2026-12-31 16:30",
+    "published_at": "2026-12-31T20:02:01.896724+00:00",
+    "timezone": "America/Sao_Paulo",
+    "status": "published",
+    "error": "",
+    "url": "https://youcity.app/city/paris?utm_source=facebook&utm_medium=social&utm_campaign=world_daily&utm_content=paris",
+    "foto": {
+      "provedor": "wikipedia",
+      "autor": "Yann Caradec from Paris, France",
+      "licenca": "CC BY-SA 2.0"
+    }
   }
 ]
